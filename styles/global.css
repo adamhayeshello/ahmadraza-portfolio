@@ -10,6 +10,11 @@
   padding: 0;
 }
 
+/* *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+} */
 html {
   scroll-behavior: smooth;
   background-color: var(--bg-primary);
@@ -307,6 +312,7 @@ a:focus-visible .arrow-slide__icon--secondary {
 
 /* Tablet Breakpoint (<= 1199.98px) */
 @media (max-width: 1199.98px) {
+
   .display-h1,
   .display-h1-italic {
     font-size: 46px;
