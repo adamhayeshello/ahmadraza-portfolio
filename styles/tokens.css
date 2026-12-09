@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Font Faces & Design Tokens
+   ========================================================================== */
+
+@font-face {
+  font-family: "Creato Display";
+  src: url("../assets/fonts/CreatoDisplay-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Creato Display";
+  src: url("../assets/fonts/CreatoDisplay-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Creato Display";
+  src: url("../assets/fonts/CreatoDisplay-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Creato Display";
+  src: url("../assets/fonts/CreatoDisplay-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Creato Display";
+  src: url("../assets/fonts/CreatoDisplay-BoldItalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  /* Palette */
+  --bg-primary: #010000;
+  --bg-pure-black: #000000;
+  --color-white: #ffffff;
+  --color-white-90: rgba(255, 255, 255, 0.9);
+  --color-offwhite: #f8f4f1;
+  --color-muted: #c2c2c2;
+  --color-accent: #fb4504;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-preloader: rgba(255, 255, 255, 0.2);
+
+  /* Typography */
+  --font-sans: "Creato Display", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "DM Serif Display", Georgia, serif;
+  --font-italic-ui: "Inter", sans-serif;
+
+  /* Layout */
+  --container-max: 1120px;
+  --section-pad-x: 30px;
+
+  /* Easing */
+  --ease-roll: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-accordion: cubic-bezier(0.22, 1, 0.36, 1);
+}
