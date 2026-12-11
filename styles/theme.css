@@ -148,3 +148,65 @@ html[data-theme="light"] .resume-tab { background: linear-gradient(90deg, #122fa
 html[data-theme="light"] .footer-social:hover { border-color: rgba(30,64,255,0.55);
   background: rgba(30,64,255,0.08); }
 html[data-theme="light"] .marquee-track i { color: #1e40ff; }
+
+/* Day-mode polish: fix every spot that was still dark-on-light */
+html[data-theme="light"] .hero__subcopy { color: rgba(13,21,38,0.78); }
+html[data-theme="light"] .ghost-fibers-canvas {
+  opacity: 0.32; filter: hue-rotate(195deg) saturate(1.5);
+}
+html[data-theme="light"] .services-bg-scrim {
+  background: radial-gradient(circle at 50% 50%,
+    rgba(246,248,255,0.25) 0%, rgba(246,248,255,0.78) 100%);
+}
+html[data-theme="light"] .work-card { background: #ffffff; }
+html[data-theme="light"] .work-card__metric,
+html[data-theme="light"] .testimonial-featured-pill {
+  background-color: rgba(255,255,255,0.9); color: #0d1526;
+  border-color: rgba(30,64,255,0.45);
+}
+html[data-theme="light"] .work-filter-btn { background-color: #ffffff; }
+html[data-theme="light"] .work-filter-btn:hover,
+html[data-theme="light"] .work-filter-btn:focus-visible { border-color: rgba(30,64,255,0.5); }
+html[data-theme="light"] .work-filter-btn.is-active { color: #fff; }
+html[data-theme="light"] .stack-pill { background-color: #ffffff; }
+html[data-theme="light"] .stack-pill:hover { border-color: rgba(30,64,255,0.5);
+  background-color: rgba(30,64,255,0.06); }
+html[data-theme="light"] .service-item__num { color: rgba(13,21,38,0.45); }
+html[data-theme="light"] .approach-step__num { color: rgba(13,21,38,0.4); }
+html[data-theme="light"] .approach-step__title { color: rgba(13,21,38,0.62); }
+html[data-theme="light"] .approach-step.is-active .approach-step__title { color: #0d1526; }
+html[data-theme="light"] .testimonial-float-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f2f6ff 100%);
+  border-color: rgba(13,21,38,0.12);
+  box-shadow: 0 22px 48px rgba(30,64,255,0.16);
+}
+html[data-theme="light"] .testimonial-col:hover .testimonial-float-card,
+html[data-theme="light"] .testimonial-col:hover .testimonial-editorial-card,
+html[data-theme="light"] .testimonial-col:hover .testimonial-stacked-panel {
+  border-color: rgba(30,64,255,0.45);
+}
+html[data-theme="light"] .testimonial-editorial-card {
+  border-color: rgba(13,21,38,0.18);
+  background: radial-gradient(circle at 50% 0%, rgba(30,64,255,0.07), transparent 62%);
+}
+html[data-theme="light"] .testimonial-stacked-panel {
+  background: linear-gradient(180deg, #ffffff, #f6f8ff);
+}
+html[data-theme="light"] .testimonial-quote-icon { color: rgba(30,64,255,0.8); }
+html[data-theme="light"] .testimonial-avatar {
+  background: radial-gradient(circle at 30% 30%, rgba(30,64,255,0.22), rgba(30,64,255,0.06));
+  border-color: rgba(30,64,255,0.45); color: #122fa8;
+}
+html[data-theme="light"] .testimonial-dot { background-color: rgba(13,21,38,0.2); }
+html[data-theme="light"] .testimonial-nav-btn { background-color: #ffffff; }
+html[data-theme="light"] .testimonial-nav-btn:hover { background-color: rgba(30,64,255,0.1); }
+html[data-theme="light"] .testimonial-upnext { background-color: rgba(30,64,255,0.03); }
+html[data-theme="light"] .testimonial-upnext:hover { background-color: rgba(30,64,255,0.08); }
+html[data-theme="light"] .contact-detail-item { background-color: #ffffff; }
+html[data-theme="light"] .contact-copy-btn { border-color: rgba(13,21,38,0.22); }
+html[data-theme="light"] .about-btn--outline {
+  background-color: rgba(13,21,38,0.04); border-color: rgba(13,21,38,0.24);
+}
+html[data-theme="light"] .about-btn--outline:hover { background-color: rgba(30,64,255,0.08);
+  border-color: rgba(30,64,255,0.5); }
+html[data-theme="light"] ::selection { background: #c9d8ff; }
