@@ -1,37 +1,37 @@
-# Ahmad Raza — Web Developer Portfolio (`AR.`)
-Complete, zero-dependency, **Vercel-ready** portfolio website built in pure HTML5, CSS3, ES6 JavaScript, and WebGL/WebGL2.
+# Ahmad Raza — Portfolio Website (v2)
 
-## Project Structure
+A complete, friendly and professional portfolio website. Pure HTML, CSS and JavaScript — no build step, deploys anywhere.
 
-```text
-portfolio-website/
+## Pages
+- `index.html` — Home: hero, services, selected work, about, process, FAQ
+- `work.html` — All projects
+- `about.html` — About, skills and values
+- `contact.html` — Contact info + working contact form (opens visitor's email app)
+
+## Project structure
+```
+ahmadraza-portfolio-v2/
 ├── index.html
+├── work.html
+├── about.html
+├── contact.html
 ├── vercel.json
-├── README.md
-├── styles/
-│   ├── tokens.css             # Local @font-face declarations, palette & typography tokens
-│   ├── global.css             # Reset, typography presets, rolling hover, arrow slide, preloader
-│   ├── sections.css           # Header, Hero, About, Main Services, More Services, Working Process
-│   └── sections-complete.css  # Selected Work, Tech Stack, Testimonials, FAQ, Contact & Footer
-├── scripts/
-│   ├── shader.js              # WebGL Hero background smoke shader
-│   ├── ghost-fibers.js        # WebGL2 GhostFibers fixed backdrop for Services sections
-│   └── main.js                # Preloader, scroll reveals, accordions, process timeline, filters & form
 └── assets/
-    ├── fonts/                 # Creato Display .woff2 font weights
-    └── images/                # Workstation previews, icons, portraits & studio mockups
+    ├── css/styles.css
+    ├── js/main.js
+    └── images/        (project & workspace images)
 ```
 
-## Deploy to Vercel (`vercel.app`)
+## Deploy (GitHub + Vercel)
+1. Upload all files/folders to your GitHub repository `ahmadraza-portfolio`
+   (replace the old files).
+2. Vercel auto-deploys. Framework Preset: **Other**. No build command.
+   Output Directory: `.`
+3. Your site updates at https://ahmadrazaa.vercel.app/
 
-1. Push this folder to a GitHub repository.
-2. Open [vercel.com/new](https://vercel.com/new) and import the repository.
-3. Framework Preset: **Other** (no build command needed; Output Directory `.`).
-4. Click **Deploy**.
-
-## Quick Customization Checklist
-
-- **Hero Portrait:** Uncomment the `<img>` inside `.hero__portrait` in `index.html` with your portrait path.
-- **CV Download:** Place your PDF resume at `assets/Ahmad-Raza-CV.pdf`.
-- **Projects & Reviews:** Update project titles, images, and client testimonials in `#work` and `#testimonials`.
-- **Contact Details:** Replace `hello@ahmadraza.dev`, `https://cal.id/rk-abir`, and social profile URLs in `index.html` and `scripts/main.js`.
+## Before publishing — update these
+- [ ] Real email: replace `hello@ahmadraza.dev` in contact.html, assets/js/main.js
+- [ ] Your photo: add it to assets/images/ and use it on the About page
+- [ ] Social links: add LinkedIn / Instagram in the footers
+- [ ] Projects: confirm names/images are your real work; add live links
+- [ ] CV: add a "Download CV" button if you have a resume PDF
