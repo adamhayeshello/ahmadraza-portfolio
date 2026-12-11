@@ -81,7 +81,22 @@
     hero.after(strip);
   }
 
-  /* 6. Footer year, always current */
+  /* 6. Full-width banner reveal */
+  const banner = document.querySelector(".banner-section");
+  if (banner) {
+    if (reduceMotion || !("IntersectionObserver" in window)) {
+      banner.classList.add("is-in");
+    } else {
+      const bio = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) { banner.classList.add("is-in"); bio.disconnect(); }
+        });
+      }, { threshold: 0.28 });
+      bio.observe(banner);
+    }
+  }
+
+  /* 7. Footer year, always current */
   document.querySelectorAll(".footer-year").forEach((el) => {
     el.textContent = new Date().getFullYear();
   });
