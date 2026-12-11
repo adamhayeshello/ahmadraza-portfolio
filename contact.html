@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — AR · Ahmad Raza</title>
+  <meta name="description" content="Contact Ahmad Raza for your website or online store project. Send an inquiry and get a reply within one business day." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:ital,wght@0,400;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/global.css" />
+  <link rel="stylesheet" href="styles/sections.css" />
+  <link rel="stylesheet" href="styles/sections-complete.css" />
+  <link rel="stylesheet" href="styles/enhancements.css" />
+  <link rel="stylesheet" href="styles/pages.css" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+</head>
+<body>
+  <!-- Preloader 5-Column Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__col" style="--col-index: 0"></div>
+    <div class="preloader__col" style="--col-index: 1"></div>
+    <div class="preloader__col" style="--col-index: 2"></div>
+    <div class="preloader__col" style="--col-index: 3"></div>
+    <div class="preloader__col" style="--col-index: 4"></div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-logo" aria-label="AR Home">
+        <span class="site-logo__emblem" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="arLogoBg" x1="2" y1="2" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1A1514" />
+                <stop offset="100%" stop-color="#070404" />
+              </linearGradient>
+              <radialGradient id="arLogoGlow" cx="0.82" cy="0.82" r="0.7">
+                <stop offset="0%" stop-color="#FB4504" stop-opacity="0.34" />
+                <stop offset="100%" stop-color="#FB4504" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="arLogoStroke" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="rgba(255,255,255,0.28)" />
+                <stop offset="55%" stop-color="rgba(255,255,255,0.08)" />
+                <stop offset="100%" stop-color="rgba(251,69,4,0.45)" />
+              </linearGradient>
+            </defs>
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="url(#arLogoBg)" />
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="url(#arLogoGlow)" />
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" stroke="url(#arLogoStroke)" stroke-width="1" />
+            <!-- Geometric Studio Apex & Spark -->
+            <path d="M9.5 24.5L17 8.5L24.5 24.5H21.2L17 15.2L12.8 24.5H9.5Z" fill="#FFFFFF" />
+            <path d="M17 18.8C17.25 20.35 18.45 21.55 20 21.8C18.45 22.05 17.25 23.25 17 24.8C16.75 23.25 15.55 22.05 14 21.8C15.55 21.55 16.75 20.35 17 18.8Z" fill="#FB4504" />
+          </svg>
+        </span>
+        <span class="site-logo__wordmark">
+          <span class="site-logo__a">A</span><span class="site-logo__r">R</span><span class="site-logo__dot" aria-hidden="true">.</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="work.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Work</span>
+        </a>
+        <a href="services.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Services</span>
+        </a>
+        <a href="about.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>About</span>
+        </a>
+        <a href="contact.html" class="site-nav__link is-active">
+          <span class="roll-text" data-roll-text>Contact</span>
+        </a>
+      </nav>
+
+      <a
+        href="contact.html"
+        class="btn-pill btn-pill--accent site-header__cta"
+      >
+        <span class="roll-text" data-roll-text>Let's Talk</span>
+        <span class="arrow-slide" aria-hidden="true">
+          <img
+            src="assets/images/arrow-white.png"
+            alt=""
+            class="arrow-slide__icon arrow-slide__icon--primary"
+            width="24"
+            height="24"
+          />
+          <img
+            src="assets/images/arrow-white.png"
+            alt=""
+            class="arrow-slide__icon arrow-slide__icon--secondary"
+            width="24"
+            height="24"
+          />
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="mobile-menu-toggle"
+        id="mobile-menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span class="mobile-menu-toggle__bar"></span>
+        <span class="mobile-menu-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer__links" aria-label="Mobile navigation">
+      <a href="work.html" class="mobile-drawer__link">Work</a>
+      <a href="services.html" class="mobile-drawer__link">Services</a>
+      <a href="about.html" class="mobile-drawer__link">About</a>
+      <a href="contact.html" class="mobile-drawer__link">Contact</a>
+    </nav>
+
+    <a
+      href="contact.html"
+      class="btn-pill btn-pill--accent"
+    >
+      <span>Let's Talk</span>
+      <span class="arrow-slide" aria-hidden="true">
+        <img
+          src="assets/images/arrow-white.png"
+          alt=""
+          class="arrow-slide__icon arrow-slide__icon--primary"
+          width="24"
+          height="24"
+        />
+      </span>
+    </a>
+  </div>
+
+  <main id="top">
+
+    <section class="page-hero"><div class="container">
+      <p class="section-badge">
+            <img src="assets/images/sparkle-dot.svg" alt="" class="section-badge__icon" width="8" height="8" />
+            <span>Contact</span>
+          </p>
+      <h1 class="page-hero__title">Let's talk about<br /><em>your project.</em></h1>
+      <p class="page-hero__sub">Fill the form and your inquiry lands straight in my inbox.
+      I'll reply with honest advice, a clear timeline, and a fair quote — usually within one business day.</p>
+    </div></section>
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <div class="contact-info__header">
+            <p class="section-badge">
+              <img
+                src="assets/images/sparkle-dot.svg"
+                alt=""
+                class="section-badge__icon"
+                width="8"
+                height="8"
+              />
+              <span>Contact</span>
+            </p>
+
+            <h2 id="contact-heading" class="display-h2">
+              Let's Build Something <span class="display-h2-italic">Great</span>
+            </h2>
+
+            <p class="contact-info__copy body-md">
+              Ready to launch a new website, upgrade your store, or build a custom web
+              tool? Send a quick message or book a call directly.
+            </p>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <div class="contact-detail-item__meta">
+                <span class="contact-detail-item__label">Location</span>
+                <span class="contact-detail-item__value">Lahore, Pakistan · Available Worldwide</span>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-detail-item__meta">
+                <span class="contact-detail-item__label">Email</span>
+                <a
+                  href="mailto:hello@ahmadraza.dev"
+                  class="contact-detail-item__value"
+                  id="contact-email-link"
+                >
+                  hello@ahmadraza.dev
+                </a>
+              </div>
+              <button
+                type="button"
+                class="contact-copy-btn"
+                id="copy-email-btn"
+                data-copy-email="hello@ahmadraza.dev"
+              >
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-detail-item__meta">
+                <span class="contact-detail-item__label">Discovery Call</span>
+                <a
+                  href="#contact"
+                  class="contact-detail-item__value"
+                >
+                  Schedule a 1:1 Call &nearr;
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Update social profile URLs with your own links -->
+          <div class="contact-socials" aria-label="Social links">
+            <a href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer" class="contact-social-pill">GitHub</a>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="contact-form__row">
+              <div class="form-field">
+                <label for="contact-name" class="form-field__label">Your Name</label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  class="form-field__input"
+                  placeholder="Ahmad Raza"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email" class="form-field__label">Email Address</label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  class="form-field__input"
+                  placeholder="you@company.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-service" class="form-field__label">Service Needed</label>
+              <select id="contact-service" name="service" class="form-field__select">
+                <option value="WordPress Development">WordPress Development</option>
+                <option value="WooCommerce Development">WooCommerce Development</option>
+                <option value="Shopify Store Development">Shopify Store Development</option>
+                <option value="Framer Development">Framer Development</option>
+                <option value="Website Design & Landing Pages">Website Design &amp; Landing Pages</option>
+                <option value="Website Redesign">Website Redesign</option>
+                <option value="Custom Plugins / AI Chatbot / Dashboard">Custom Plugins / AI Chatbot / Dashboard</option>
+                <option value="Speed & SEO Optimization">Speed &amp; SEO Optimization</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message" class="form-field__label">Project Details</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                class="form-field__textarea"
+                placeholder="Tell me a little about your project goals, timeline, and links..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-pill btn-pill--accent contact-form__submit">
+              <span class="roll-text" data-roll-text>Send Inquiry</span>
+              <span class="arrow-slide" aria-hidden="true">
+                <img
+                  src="assets/images/arrow-white.svg"
+                  alt=""
+                  class="arrow-slide__icon arrow-slide__icon--primary"
+                  width="24"
+                  height="24"
+                />
+                <img
+                  src="assets/images/arrow-white.svg"
+                  alt=""
+                  class="arrow-slide__icon arrow-slide__icon--secondary"
+                  width="24"
+                  height="24"
+                />
+              </span>
+            </button>
+
+            <div
+              class="contact-form__status"
+              id="contact-form-status"
+              role="status"
+              aria-live="polite"
+            ></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div style="height:70px"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer-cta">
+        <div>
+          <h2 class="footer-cta__title">Have an idea?<br />Let's build it <em>together.</em></h2>
+          <p class="footer-cta__sub">
+            Tell me about your project — a store, a brand website, or a redesign.
+            I'll reply with honest advice, a clear timeline, and a fair quote.
+          </p>
+        </div>
+        <a href="contact.html" class="btn-pill btn-pill--light">
+          <span class="roll-text" data-roll-text>Start a Project</span>
+          <span class="arrow-slide" aria-hidden="true">
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--primary" width="24" height="24" />
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--secondary" width="24" height="24" />
+          </span>
+        </a>
+      </div>
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo" aria-label="AR Home">
+            <span class="site-logo__emblem" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="#110D0C" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+                <path d="M9.5 24.5L17 8.5L24.5 24.5H21.2L17 15.2L12.8 24.5H9.5Z" fill="#FFFFFF" />
+                <path d="M17 18.8C17.25 20.35 18.45 21.55 20 21.8C18.45 22.05 17.25 23.25 17 24.8C16.75 23.25 15.55 22.05 14 21.8C15.55 21.55 16.75 20.35 17 18.8Z" fill="#FB4504" />
+              </svg>
+            </span>
+            <span class="site-logo__wordmark">
+              <span class="site-logo__a">A</span><span class="site-logo__r">R</span><span class="site-logo__dot" aria-hidden="true">.</span>
+            </span>
+          </a>
+          <p class="footer-brand__tagline">
+            Web Developer based in Lahore, Pakistan — building fast business websites,
+            high-converting online stores, and custom digital tools.
+          </p>
+          <div class="footer-socials">
+            <a class="footer-social" href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="footer-social" href="mailto:hello@ahmadraza.dev">hello@ahmadraza.dev</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Navigation</span>
+          <div class="footer-col__links">
+            <a href="index.html" class="footer-col__link">Home</a>
+            <a href="about.html" class="footer-col__link">About Me</a>
+            <a href="services.html" class="footer-col__link">Services</a>
+            <a href="index.html#approach" class="footer-col__link">Working Process</a>
+            <a href="work.html" class="footer-col__link">Selected Work</a>
+            <a href="index.html#faq" class="footer-col__link">FAQ</a>
+            <a href="contact.html" class="footer-col__link">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Core Services</span>
+          <div class="footer-col__links">
+            <a href="services.html" class="footer-col__link">WordPress &amp; WooCommerce</a>
+            <a href="services.html" class="footer-col__link">Shopify Store Development</a>
+            <a href="services.html" class="footer-col__link">Framer &amp; Landing Pages</a>
+            <a href="services.html" class="footer-col__link">Custom Plugins &amp; AI Chatbots</a>
+            <a href="services.html" class="footer-col__link">Speed &amp; Local SEO</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Get in Touch</span>
+          <div class="footer-col__links">
+            <a href="mailto:hello@ahmadraza.dev" class="footer-col__link">hello@ahmadraza.dev</a>
+            <a href="contact.html" class="footer-col__link">Book a Discovery Call</a>
+            <a href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer" class="footer-col__link">GitHub Profile</a>
+            <span class="footer-col__link" style="cursor:default">Lahore, Pakistan · Worldwide</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-watermark" aria-hidden="true">AHMAD RAZA</div>
+
+      <div class="footer-bottom">
+        <p class="footer-bottom__copy">&copy; <span class="footer-year">2026</span> Ahmad Raza. All rights reserved.</p>
+        <p class="footer-bottom__copy">Designed &amp; built with care in Lahore.</p>
+        <a href="#top" class="footer-bottom__top">
+          <span>Back to top</span>
+          <span aria-hidden="true">&uarr;</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/enhancements.js"></script>
+  <script src="scripts/form.js"></script>
+</body>
+</html>

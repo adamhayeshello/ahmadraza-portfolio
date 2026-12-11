@@ -11,7 +11,9 @@ Live: https://ahmadrazaa.vercel.app/
 
 ```
 ahmadraza-portfolio/
-├── index.html                  # Full single-page site (hero to footer)
+├── index.html                  # Home (hero to footer)
+├── about.html / services.html  # Inner pages, same visual identity
+├── work.html / contact.html    # Projects + contact form (inquiry to Gmail)
 ├── vercel.json                 # Clean URLs + asset caching
 ├── README.md
 ├── styles/
@@ -19,13 +21,14 @@ ahmadraza-portfolio/
 │   ├── global.css              # Reset, typography, preloader, header
 │   ├── sections.css            # Hero, About, Main Services, Approach
 │   ├── sections-complete.css   # Work, Stack, Testimonials, FAQ, Contact, Footer
-│   └── enhancements.css        # Animation layer + upgraded footer
+│   ├── enhancements.css        # Animation layer + upgraded footer
+│   └── pages.css               # Inner-page layouts
 ├── scripts/
 │   ├── shader.js               # WebGL hero background smoke shader
 │   ├── ghost-fibers.js         # WebGL2 backdrop for Services
 │   ├── main.js                 # Preloader, reveals, accordions, filters, form
-│   └── enhancements.js         # Scroll progress, spotlight cards, magnetic
-│                               # buttons, marquee, staggered reveals
+│   ├── enhancements.js         # Scroll progress, spotlight, magnetic, marquee
+│   └── form.js                 # Contact form -> Gmail inbox via FormSubmit
 └── assets/
     ├── fonts/                  # Creato Display .woff2 weights
     └── images/                 # Portraits, project & service images
