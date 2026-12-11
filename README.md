@@ -1,37 +1,54 @@
-# Ahmad Raza — Portfolio Website (v2)
+# Ahmad Raza — Web Developer Portfolio (AR.)
 
-A complete, friendly and professional portfolio website. Pure HTML, CSS and JavaScript — no build step, deploys anywhere.
+Complete, zero-dependency, **Vercel-ready** portfolio website built in pure
+HTML5, CSS3, ES6 JavaScript, and WebGL/WebGL2. Dark premium visual identity
+with smooth modern animations (ReactBits-inspired, implemented in vanilla
+CSS/JS — no build step).
 
-## Pages
-- `index.html` — Home: hero, services, selected work, about, process, FAQ
-- `work.html` — All projects
-- `about.html` — About, skills and values
-- `contact.html` — Contact info + working contact form (opens visitor's email app)
+Live: https://ahmadrazaa.vercel.app/
 
-## Project structure
+## Project Structure
+
 ```
-ahmadraza-portfolio-v2/
-├── index.html
-├── work.html
-├── about.html
-├── contact.html
-├── vercel.json
+ahmadraza-portfolio/
+├── index.html                  # Full single-page site (hero to footer)
+├── vercel.json                 # Clean URLs + asset caching
+├── README.md
+├── styles/
+│   ├── tokens.css              # Fonts, palette & design tokens
+│   ├── global.css              # Reset, typography, preloader, header
+│   ├── sections.css            # Hero, About, Main Services, Approach
+│   ├── sections-complete.css   # Work, Stack, Testimonials, FAQ, Contact, Footer
+│   └── enhancements.css        # Animation layer + upgraded footer
+├── scripts/
+│   ├── shader.js               # WebGL hero background smoke shader
+│   ├── ghost-fibers.js         # WebGL2 backdrop for Services
+│   ├── main.js                 # Preloader, reveals, accordions, filters, form
+│   └── enhancements.js         # Scroll progress, spotlight cards, magnetic
+│                               # buttons, marquee, staggered reveals
 └── assets/
-    ├── css/styles.css
-    ├── js/main.js
-    └── images/        (project & workspace images)
+    ├── fonts/                  # Creato Display .woff2 weights
+    └── images/                 # Portraits, project & service images
 ```
 
-## Deploy (GitHub + Vercel)
-1. Upload all files/folders to your GitHub repository `ahmadraza-portfolio`
-   (replace the old files).
-2. Vercel auto-deploys. Framework Preset: **Other**. No build command.
-   Output Directory: `.`
-3. Your site updates at https://ahmadrazaa.vercel.app/
+## Animations included
 
-## Before publishing — update these
-- [ ] Real email: replace `hello@ahmadraza.dev` in contact.html, assets/js/main.js
-- [ ] Your photo: add it to assets/images/ and use it on the About page
-- [ ] Social links: add LinkedIn / Instagram in the footers
-- [ ] Projects: confirm names/images are your real work; add live links
-- [ ] CV: add a "Download CV" button if you have a resume PDF
+- Preloader curtain, WebGL hero shader, ghost-fibers backdrop
+- Hero title line reveal with blur-in + gradient shine
+- Scroll-triggered word/char reveals, counters, approach timeline
+- Staggered fade-up reveals, spotlight hover glow on cards
+- Magnetic buttons, skills marquee, scroll progress bar
+- Work filters, services & FAQ accordions, rolling link text
+- `prefers-reduced-motion` respected
+
+## Deploy to Vercel
+
+Push to GitHub — Vercel auto-deploys. Framework Preset: **Other**,
+no build command, Output Directory: `.`
+
+## Customization checklist
+
+- [ ] Real email: replace `hello@ahmadraza.dev` in `index.html` + `scripts/main.js`
+- [ ] Socials: add real LinkedIn / Instagram URLs (GitHub is already linked)
+- [ ] Projects & testimonials: confirm names, images and reviews are real
+- [ ] CV: add `assets/Ahmad-Raza-CV.pdf` and a download button if wanted

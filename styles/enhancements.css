@@ -1,0 +1,188 @@
+/* ==========================================================================
+   Enhancements — modern animation layer (ReactBits-inspired, vanilla)
+   Keeps the original visual identity: dark, premium, orange accent.
+   ========================================================================== */
+
+/* Smooth anchor scrolling with header offset */
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 96px; }
+
+/* Scroll progress bar */
+.scroll-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0;
+  background: linear-gradient(90deg, var(--color-accent), #ff8a3d);
+  z-index: 200; pointer-events: none;
+  box-shadow: 0 0 12px rgba(251, 69, 4, 0.55);
+}
+
+/* Hero title: line-by-line rise + blur-in (SplitText style) */
+.hero__title .line {
+  display: block;
+  opacity: 0;
+  transform: translateY(46px);
+  filter: blur(10px);
+  animation: hero-line-in 1s var(--ease-accordion) forwards;
+}
+.hero__title .line:nth-child(1) { animation-delay: 0.55s; }
+.hero__title .line:nth-child(2) { animation-delay: 0.72s; }
+.hero__title .line:nth-child(3) { animation-delay: 0.89s; }
+.hero__subcopy, .hero__actions, .hero .section-badge {
+  opacity: 0; transform: translateY(24px);
+  animation: hero-line-in 0.9s var(--ease-accordion) forwards;
+}
+.hero .section-badge { animation-delay: 0.4s; }
+.hero__subcopy { animation-delay: 1.08s; }
+.hero__actions { animation-delay: 1.24s; }
+@keyframes hero-line-in {
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+
+/* Gradient shimmer on the italic hero line */
+.hero__title .display-h1-italic {
+  background: linear-gradient(100deg, #fff 30%, #ffb59d 48%, var(--color-accent) 55%, #fff 72%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+  animation: hero-line-in 1s var(--ease-accordion) 0.89s forwards,
+             gradient-shine 5.5s ease-in-out 2.2s infinite;
+}
+@keyframes gradient-shine {
+  0%, 100% { background-position: 115% 0; }
+  50% { background-position: -15% 0; }
+}
+
+/* Fade-up reveal for headings & cards (staggered via JS --d) */
+.enh-reveal {
+  opacity: 0; transform: translateY(34px);
+  transition: opacity 0.85s var(--ease-accordion),
+              transform 0.85s var(--ease-accordion);
+  transition-delay: var(--d, 0ms);
+  will-change: opacity, transform;
+}
+.enh-reveal.is-in { opacity: 1; transform: translateY(0); }
+
+/* Spotlight hover glow (ReactBits SpotlightCard style) */
+.spotlight { position: relative; }
+.spotlight::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%),
+              rgba(251, 69, 4, 0.13), transparent 65%);
+  opacity: 0; transition: opacity 0.35s ease; pointer-events: none;
+}
+.spotlight:hover::after { opacity: 1; }
+
+/* Work cards: gentle lift + image zoom */
+.work-card { transition: transform 0.45s var(--ease-accordion),
+                        border-color 0.45s ease, box-shadow 0.45s ease; }
+.work-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.55),
+              0 0 0 1px rgba(251, 69, 4, 0.22);
+}
+.work-card img { transition: transform 0.7s var(--ease-accordion); }
+.work-card:hover img { transform: scale(1.045); }
+
+/* Magnetic buttons get a soft glow */
+.btn-pill { transition: box-shadow 0.35s ease; will-change: transform; }
+.btn-pill:hover { box-shadow: 0 14px 34px rgba(251, 69, 4, 0.28); }
+
+/* Skills marquee strip */
+.marquee-strip {
+  overflow: hidden; padding: 20px 0;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.marquee-track {
+  display: flex; gap: 0; white-space: nowrap; width: max-content;
+  animation: marquee-scroll 30s linear infinite;
+}
+.marquee-strip:hover .marquee-track { animation-play-state: paused; }
+.marquee-track span {
+  font-family: var(--font-sans); font-size: 15px; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--color-muted); padding: 0 20px;
+}
+.marquee-track i { color: var(--color-accent); font-style: normal; align-self: center; }
+@keyframes marquee-scroll { to { transform: translateX(-50%); } }
+
+/* --------------------------------------------------------------------------
+   Footer — decent, complete, premium
+   -------------------------------------------------------------------------- */
+.site-footer {
+  padding: 0 var(--section-pad-x) 34px;
+  border-top: none;
+  background:
+    radial-gradient(720px 300px at 85% -10%, rgba(251, 69, 4, 0.12), transparent 65%),
+    linear-gradient(180deg, #0a0605, var(--bg-primary) 42%);
+  overflow: hidden;
+}
+.site-footer::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(251, 69, 4, 0.65), transparent);
+}
+.footer-cta {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 28px; flex-wrap: wrap;
+  padding: 58px 0 44px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.footer-cta__title {
+  font-family: var(--font-sans); font-weight: 700;
+  font-size: clamp(30px, 4.4vw, 46px); line-height: 1.12; letter-spacing: -0.01em;
+  color: var(--color-white); max-width: 560px;
+}
+.footer-cta__title em {
+  font-family: var(--font-serif); font-style: italic; font-weight: 400;
+  color: var(--color-accent);
+}
+.footer-cta__sub {
+  font-family: var(--font-body); font-size: 15px; line-height: 1.65;
+  color: var(--color-muted); max-width: 480px; margin-top: 12px;
+}
+.footer-top { padding-top: 48px; grid-template-columns: 1.5fr 1fr 1fr 1fr; }
+.footer-socials { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+.footer-social {
+  font-family: var(--font-body); font-size: 13.5px; color: var(--color-white-90);
+  border: 1px solid var(--border-subtle); border-radius: 999px;
+  padding: 8px 16px; transition: border-color 0.25s ease, color 0.25s ease,
+              background 0.25s ease, transform 0.25s ease;
+}
+.footer-social:hover {
+  border-color: rgba(251, 69, 4, 0.6); color: #fff;
+  background: rgba(251, 69, 4, 0.1); transform: translateY(-2px);
+}
+.footer-col__link { position: relative; width: fit-content; }
+.footer-col__link::after {
+  content: ""; position: absolute; left: 0; bottom: -3px; height: 1px; width: 100%;
+  background: var(--color-accent); transform: scaleX(0); transform-origin: left;
+  transition: transform 0.32s var(--ease-accordion);
+}
+.footer-col__link:hover::after { transform: scaleX(1); }
+.footer-watermark {
+  font-family: var(--font-sans); font-weight: 700; text-align: center;
+  font-size: clamp(74px, 15.5vw, 196px); line-height: 0.95; letter-spacing: 0.01em;
+  color: transparent; -webkit-text-stroke: 1px rgba(255, 255, 255, 0.09);
+  margin: 44px 0 6px; user-select: none; pointer-events: none;
+}
+.footer-bottom__top {
+  border: 1px solid var(--border-subtle); border-radius: 999px; padding: 9px 18px;
+  transition: border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+.footer-bottom__top:hover {
+  border-color: rgba(251, 69, 4, 0.6); transform: translateY(-2px);
+}
+@media (max-width: 1199.98px) { .footer-top { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 767.98px) {
+  .footer-top { grid-template-columns: 1fr; }
+  .footer-cta { padding: 44px 0 36px; }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero__title .line, .hero__subcopy, .hero__actions, .hero .section-badge,
+  .enh-reveal { opacity: 1 !important; transform: none !important;
+    filter: none !important; animation: none !important; transition: none !important; }
+  .marquee-track { animation: none; }
+}
