@@ -186,3 +186,33 @@ section[id] { scroll-margin-top: 96px; }
     filter: none !important; animation: none !important; transition: none !important; }
   .marquee-track { animation: none; }
 }
+
+/* Whole-card links */
+.card-stretch { position: absolute; inset: 0; z-index: 3; border-radius: inherit; }
+.work-card { position: relative; }
+.work-card__link { position: relative; z-index: 4; }
+.main-service-card { cursor: pointer; }
+
+/* Featured project showcase (home) */
+.featured-project { padding: 84px var(--section-pad-x) 6px; position: relative; }
+.featured-card {
+  display: grid; grid-template-columns: 1.08fr 0.92fr; overflow: hidden;
+  border: 1px solid var(--border-subtle); border-radius: 26px;
+  background: linear-gradient(150deg, rgba(251,69,4,0.09), rgba(255,255,255,0.02) 55%);
+  transition: border-color 0.45s ease, box-shadow 0.45s ease, transform 0.45s var(--ease-accordion);
+}
+.featured-card:hover { border-color: rgba(251,69,4,0.4); transform: translateY(-5px);
+  box-shadow: 0 34px 70px rgba(0,0,0,0.55); }
+.featured-card__media { overflow: hidden; min-height: 340px; }
+.featured-card__media img { width: 100%; height: 100%; object-fit: cover; display: block;
+  transition: transform 0.8s var(--ease-accordion); }
+.featured-card:hover .featured-card__media img { transform: scale(1.05); }
+.featured-card__body { padding: 44px 42px; display: flex; flex-direction: column; justify-content: center; }
+.featured-card__cat { font-family: var(--font-body); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.13em; text-transform: uppercase; color: var(--color-accent); }
+.featured-card__body h3 { font-family: var(--font-sans); font-size: clamp(28px,3.4vw,40px);
+  font-weight: 500; letter-spacing: -0.02em; color: var(--color-white); margin: 12px 0 14px; }
+.featured-card__body p { font-family: var(--font-body); font-size: 15.5px; line-height: 1.75; color: var(--color-muted); }
+.featured-card__actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 28px; align-items: center; }
+@media (max-width: 920px) { .featured-card { grid-template-columns: 1fr; }
+  .featured-card__media { min-height: 230px; } .featured-card__body { padding: 32px 28px; } }
