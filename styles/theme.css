@@ -1,0 +1,122 @@
+/* ==========================================================================
+   Day / Night theme — dark is the original design (default).
+   Light is a softer "day" version of the same identity: warm cream
+   background, ink text, same orange accent. Toggle in the header.
+   ========================================================================== */
+
+/* Smooth colour change when switching */
+body, .site-header, .site-footer, .pg-card, .work-card, .featured-card,
+.contact-form-card, .testimonial-editorial-card, .mobile-drawer {
+  transition: background-color 0.45s ease, color 0.45s ease,
+              border-color 0.45s ease;
+}
+
+/* Toggle switch */
+.theme-toggle {
+  position: relative; flex: none; width: 66px; height: 34px; border-radius: 999px;
+  border: 1px solid var(--border-subtle); background: rgba(255,255,255,0.06);
+  cursor: pointer; display: inline-flex; align-items: center;
+  justify-content: space-between; padding: 0 9px; font-size: 14px; line-height: 1;
+  transition: background 0.35s ease, border-color 0.35s ease, transform 0.25s ease;
+}
+.theme-toggle:hover { border-color: rgba(251,69,4,0.55); transform: translateY(-1px); }
+.theme-toggle__knob {
+  position: absolute; top: 3px; left: 3px; width: 26px; height: 26px;
+  border-radius: 50%; background: linear-gradient(145deg, #ffb59d, var(--color-accent));
+  box-shadow: 0 4px 12px rgba(251,69,4,0.45);
+  transition: transform 0.45s var(--ease-accordion);
+  display: grid; place-items: center; font-size: 13px;
+}
+html[data-theme="light"] .theme-toggle { background: rgba(23,18,15,0.06); }
+html[data-theme="light"] .theme-toggle__knob { transform: translateX(32px); }
+@media (max-width: 640px) { .theme-toggle { width: 58px; height: 31px; }
+  .theme-toggle__knob { width: 23px; height: 23px; }
+  html[data-theme="light"] .theme-toggle__knob { transform: translateX(27px); } }
+
+/* ---------------- Light (day) version ---------------- */
+html[data-theme="light"] {
+  --bg-primary: #faf6f0;
+  --bg-pure-black: #ffffff;
+  --color-white: #1a140f;
+  --color-white-90: rgba(26, 20, 15, 0.9);
+  --color-offwhite: #241b14;
+  --color-muted: #655b51;
+  --border-subtle: rgba(26, 20, 15, 0.13);
+  --border-preloader: rgba(26, 20, 15, 0.2);
+  color-scheme: light;
+}
+html[data-theme="light"] body { background-color: var(--bg-primary); }
+
+/* Header / drawer on cream */
+html[data-theme="light"] .site-header { background-color: rgba(250,246,240,0.82); }
+html[data-theme="light"] .mobile-drawer { background-color: #fffdf9; }
+
+/* Hero: soften the dark smoke shader, keep the portrait */
+html[data-theme="light"] .hero__shader-wrap { opacity: 0.13; }
+html[data-theme="light"] .hero__title .display-h1-italic {
+  background: linear-gradient(100deg, #1a140f 30%, #c93a02 52%, var(--color-accent) 62%, #1a140f 78%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+}
+html[data-theme="light"] .page-hero__title em {
+  background: linear-gradient(100deg, #1a140f 25%, #c93a02 55%, var(--color-accent) 80%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+}
+
+/* Buttons keep contrast */
+html[data-theme="light"] .btn-pill--accent { color: #fff; }
+html[data-theme="light"] .btn-pill--light .arrow-slide__icon { filter: invert(1); }
+html[data-theme="light"] .about-btn--accent { color: #fff; }
+
+/* Image cards: text stays white over photos */
+html[data-theme="light"] .main-service-card__title,
+html[data-theme="light"] .main-service-card__cta { color: #fff; }
+html[data-theme="light"] .main-service-card { background-color: #17110d; }
+
+/* Cards & surfaces on cream */
+html[data-theme="light"] .pg-card,
+html[data-theme="light"] .pg-stat,
+html[data-theme="light"] .contact-form-card,
+html[data-theme="light"] .testimonial-editorial-card,
+html[data-theme="light"] .testimonial-stacked-panel {
+  background: linear-gradient(160deg, #ffffff, #fdf9f3);
+  box-shadow: 0 16px 38px rgba(90, 60, 30, 0.08);
+}
+html[data-theme="light"] .work-card {
+  background: linear-gradient(180deg, #ffffff, #fdf9f3);
+}
+html[data-theme="light"] .work-card:hover {
+  box-shadow: 0 28px 56px rgba(90,60,30,0.16), 0 0 0 1px rgba(251,69,4,0.25);
+}
+html[data-theme="light"] .featured-card {
+  background: linear-gradient(150deg, rgba(251,69,4,0.10), #ffffff 58%);
+}
+html[data-theme="light"] .featured-card:hover { box-shadow: 0 30px 60px rgba(90,60,30,0.16); }
+html[data-theme="light"] .work-filter-btn { background: rgba(26,20,15,0.04); }
+html[data-theme="light"] .approach-track { background: rgba(26,20,15,0.05); }
+html[data-theme="light"] .form-field__input,
+html[data-theme="light"] .form-field__select,
+html[data-theme="light"] .form-field__textarea {
+  background-color: #ffffff; color: #1a140f;
+}
+html[data-theme="light"] .form-field__input:focus,
+html[data-theme="light"] .form-field__select:focus,
+html[data-theme="light"] .form-field__textarea:focus {
+  background-color: #fff7ef;
+}
+html[data-theme="light"] .pg-portrait,
+html[data-theme="light"] .featured-card__media img { box-shadow: none; }
+
+/* Footer on cream */
+html[data-theme="light"] .site-footer {
+  background:
+    radial-gradient(720px 300px at 85% -10%, rgba(251,69,4,0.13), transparent 65%),
+    linear-gradient(180deg, #f6efe5, var(--bg-primary) 45%);
+}
+html[data-theme="light"] .footer-watermark {
+  -webkit-text-stroke: 1px rgba(26,20,15,0.13);
+}
+html[data-theme="light"] .footer-social:hover { color: #1a140f; }
+
