@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milo AI Case Study — AR · Ahmad Raza</title>
+  <meta name="description" content="Case study: Milo AI, a Shopify AI shopping assistant with an animated robot widget, embedded dashboard and store learning, built by Ahmad Raza." />
+  <script>try{if(localStorage.getItem('ar-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:ital,wght@0,400;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/global.css" />
+  <link rel="stylesheet" href="styles/sections.css" />
+  <link rel="stylesheet" href="styles/sections-complete.css" />
+  <link rel="stylesheet" href="styles/enhancements.css" />
+  <link rel="stylesheet" href="styles/pages.css" />
+  <link rel="stylesheet" href="styles/theme.css" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+</head>
+<body>
+  <!-- Preloader 5-Column Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__col" style="--col-index: 0"></div>
+    <div class="preloader__col" style="--col-index: 1"></div>
+    <div class="preloader__col" style="--col-index: 2"></div>
+    <div class="preloader__col" style="--col-index: 3"></div>
+    <div class="preloader__col" style="--col-index: 4"></div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-logo" aria-label="AR Home">
+        <span class="site-logo__emblem" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="arLogoBg" x1="2" y1="2" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1A1514" />
+                <stop offset="100%" stop-color="#070404" />
+              </linearGradient>
+              <radialGradient id="arLogoGlow" cx="0.82" cy="0.82" r="0.7">
+                <stop offset="0%" stop-color="#FB4504" stop-opacity="0.34" />
+                <stop offset="100%" stop-color="#FB4504" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="arLogoStroke" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="rgba(255,255,255,0.28)" />
+                <stop offset="55%" stop-color="rgba(255,255,255,0.08)" />
+                <stop offset="100%" stop-color="rgba(251,69,4,0.45)" />
+              </linearGradient>
+            </defs>
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="url(#arLogoBg)" />
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="url(#arLogoGlow)" />
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" stroke="url(#arLogoStroke)" stroke-width="1" />
+            <!-- Geometric Studio Apex & Spark -->
+            <path d="M9.5 24.5L17 8.5L24.5 24.5H21.2L17 15.2L12.8 24.5H9.5Z" fill="#FFFFFF" />
+            <path d="M17 18.8C17.25 20.35 18.45 21.55 20 21.8C18.45 22.05 17.25 23.25 17 24.8C16.75 23.25 15.55 22.05 14 21.8C15.55 21.55 16.75 20.35 17 18.8Z" fill="#FB4504" />
+          </svg>
+        </span>
+        <span class="site-logo__wordmark">
+          <span class="site-logo__a">A</span><span class="site-logo__r">R</span><span class="site-logo__dot" aria-hidden="true">.</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="work.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Work</span>
+        </a>
+        <a href="services.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Services</span>
+        </a>
+        <a href="about.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>About</span>
+        </a>
+        <a href="contact.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Contact</span>
+        </a>
+      </nav>
+
+      <a
+        href="contact.html"
+        class="btn-pill btn-pill--accent site-header__cta"
+      >
+        <span class="roll-text" data-roll-text>Let's Talk</span>
+        <span class="arrow-slide" aria-hidden="true">
+          <img
+            src="assets/images/arrow-white.png"
+            alt=""
+            class="arrow-slide__icon arrow-slide__icon--primary"
+            width="24"
+            height="24"
+          />
+          <img
+            src="assets/images/arrow-white.png"
+            alt=""
+            class="arrow-slide__icon arrow-slide__icon--secondary"
+            width="24"
+            height="24"
+          />
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="mobile-menu-toggle"
+        id="mobile-menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span class="mobile-menu-toggle__bar"></span>
+        <span class="mobile-menu-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer__links" aria-label="Mobile navigation">
+      <a href="work.html" class="mobile-drawer__link">Work</a>
+      <a href="services.html" class="mobile-drawer__link">Services</a>
+      <a href="about.html" class="mobile-drawer__link">About</a>
+      <a href="contact.html" class="mobile-drawer__link">Contact</a>
+    </nav>
+
+    <a
+      href="contact.html"
+      class="btn-pill btn-pill--accent"
+    >
+      <span>Let's Talk</span>
+      <span class="arrow-slide" aria-hidden="true">
+        <img
+          src="assets/images/arrow-white.png"
+          alt=""
+          class="arrow-slide__icon arrow-slide__icon--primary"
+          width="24"
+          height="24"
+        />
+      </span>
+    </a>
+  </div>
+
+  <main id="top">
+
+    <section class="page-hero"><div class="container">
+      <p class="section-badge"><img src="assets/images/sparkle-dot.svg" alt="" class="section-badge__icon" width="8" height="8" /><span>Case Study · Shopify App</span></p>
+      <h1 class="page-hero__title">Milo AI — a friendly AI<br /><em>shopping assistant.</em></h1>
+      <p class="page-hero__sub">Milo AI is a Shopify app I designed and built end-to-end. An animated
+      robot widget chats with store customers, learns from the store's own products and policies,
+      and answers in English, Urdu and Roman Urdu — short, friendly and always from real store information.</p>
+      <p style="margin-top:26px;display:flex;gap:18px;flex-wrap:wrap">
+        <a href="https://ai-milo.vercel.app/" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Try the Live Demo ↗</a>
+        <a href="work.html" style="color:var(--color-white);font-weight:600;font-family:var(--font-body);font-size:15px">← Back to Work</a>
+      </p>
+    </div></section>
+
+    <section class="page-section"><div class="container">
+      <div class="pg-stats">
+        <div class="pg-stat"><b>24/7</b><span>Customer answers, always online</span></div>
+        <div class="pg-stat"><b>3</b><span>Languages: English · Urdu · Roman Urdu</span></div>
+        <div class="pg-stat"><b>5<i> min</i></b><span>From install to live chat</span></div>
+        <div class="pg-stat"><b>Live</b><span>ai-milo.vercel.app</span></div>
+      </div>
+    </div></section>
+
+    <section class="page-section"><div class="container"><div class="pg-split">
+      <div>
+        <h2 class="page-section__title" style="text-align:left">What I built</h2>
+        <p style="margin-top:18px">Store owners install Milo, scan their products, policies, pages and
+        collections from the dashboard, and turn the chat on from their theme editor. Milo builds a private
+        knowledge base for that store and answers customer questions about delivery, returns, prices and
+        products — in the customer's own language. If Milo does not know an answer, it says so honestly
+        and points the customer to store support instead of inventing information.</p>
+        <p style="margin-top:14px">The app includes an embedded glassy dashboard inside Shopify Admin with
+        overview stats, assistant settings, guardrails, knowledge management, suggested questions,
+        conversation history and plan usage — plus a complete marketing landing page with a live demo.</p>
+      </div>
+      <img class="pg-portrait" src="assets/images/service-shopify-dev.jpg" alt="Milo AI live demo chat" loading="lazy" />
+    </div></div></section>
+
+    <section class="page-section" style="padding-bottom:90px"><div class="container">
+      <div class="page-section__head">
+        <h2 class="page-section__title">Inside Milo AI</h2>
+        <p class="page-section__sub">Every part designed, built and tested on a real Shopify store.</p>
+      </div>
+      <div class="pg-grid">
+        <div class="pg-card"><div class="pg-card__icon">🤖</div><h3>Animated Robot Widget</h3>
+          <p>A friendly robot character on the storefront with suggested questions for one-tap conversation starts, turned on or off from the theme editor.</p></div>
+        <div class="pg-card"><div class="pg-card__icon">📊</div><h3>Embedded Dashboard</h3>
+          <p>A glassy dashboard inside Shopify Admin: overview, assistant settings, guardrails, knowledge, conversations and plans.</p></div>
+        <div class="pg-card"><div class="pg-card__icon">🔍</div><h3>Store Scan Learning</h3>
+          <p>One click scans products, policies, pages and collections into Milo's knowledge, so answers always match the real store.</p></div>
+        <div class="pg-card"><div class="pg-card__icon">💬</div><h3>Suggested Questions</h3>
+          <p>Milo auto-generates store-specific questions like delivery and return policy, editable anytime from the dashboard.</p></div>
+        <div class="pg-card"><div class="pg-card__icon">🌐</div><h3>Roman Urdu Replies</h3>
+          <p>Customers ask in English, Urdu or Roman Urdu and Milo replies in the same language and style, in 2–4 short sentences.</p></div>
+        <div class="pg-card"><div class="pg-card__icon">🛡️</div><h3>Honest Answers</h3>
+          <p>Guardrails, fallback messages and support contact settings keep Milo accurate — it never invents prices or policies.</p></div>
+      </div>
+    </div></section>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer-cta">
+        <div>
+          <h2 class="footer-cta__title">Have an idea?<br />Let's build it <em>together.</em></h2>
+          <p class="footer-cta__sub">
+            Tell me about your project — a store, a brand website, or a redesign.
+            I'll reply with honest advice, a clear timeline, and a fair quote.
+          </p>
+        </div>
+        <a href="contact.html" class="btn-pill btn-pill--light">
+          <span class="roll-text" data-roll-text>Start a Project</span>
+          <span class="arrow-slide" aria-hidden="true">
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--primary" width="24" height="24" />
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--secondary" width="24" height="24" />
+          </span>
+        </a>
+      </div>
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo" aria-label="AR Home">
+            <span class="site-logo__emblem" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="#110D0C" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+                <path d="M9.5 24.5L17 8.5L24.5 24.5H21.2L17 15.2L12.8 24.5H9.5Z" fill="#FFFFFF" />
+                <path d="M17 18.8C17.25 20.35 18.45 21.55 20 21.8C18.45 22.05 17.25 23.25 17 24.8C16.75 23.25 15.55 22.05 14 21.8C15.55 21.55 16.75 20.35 17 18.8Z" fill="#FB4504" />
+              </svg>
+            </span>
+            <span class="site-logo__wordmark">
+              <span class="site-logo__a">A</span><span class="site-logo__r">R</span><span class="site-logo__dot" aria-hidden="true">.</span>
+            </span>
+          </a>
+          <p class="footer-brand__tagline">
+            Web Developer based in Lahore, Pakistan — building fast business websites,
+            high-converting online stores, and custom digital tools.
+          </p>
+          <div class="footer-socials">
+            <a class="footer-social" href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="footer-social" href="mailto:hello@ahmadraza.dev">hello@ahmadraza.dev</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Navigation</span>
+          <div class="footer-col__links">
+            <a href="index.html" class="footer-col__link">Home</a>
+            <a href="about.html" class="footer-col__link">About Me</a>
+            <a href="services.html" class="footer-col__link">Services</a>
+            <a href="index.html#approach" class="footer-col__link">Working Process</a>
+            <a href="work.html" class="footer-col__link">Selected Work</a>
+            <a href="index.html#faq" class="footer-col__link">FAQ</a>
+            <a href="contact.html" class="footer-col__link">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Core Services</span>
+          <div class="footer-col__links">
+            <a href="services.html" class="footer-col__link">WordPress &amp; WooCommerce</a>
+            <a href="services.html" class="footer-col__link">Shopify Store Development</a>
+            <a href="services.html" class="footer-col__link">Framer &amp; Landing Pages</a>
+            <a href="services.html" class="footer-col__link">Custom Plugins &amp; AI Chatbots</a>
+            <a href="services.html" class="footer-col__link">Speed &amp; Local SEO</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Get in Touch</span>
+          <div class="footer-col__links">
+            <a href="mailto:hello@ahmadraza.dev" class="footer-col__link">hello@ahmadraza.dev</a>
+            <a href="contact.html" class="footer-col__link">Book a Discovery Call</a>
+            <a href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer" class="footer-col__link">GitHub Profile</a>
+            <span class="footer-col__link" style="cursor:default">Lahore, Pakistan · Worldwide</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-watermark" aria-hidden="true">AHMAD RAZA</div>
+
+      <div class="footer-bottom">
+        <p class="footer-bottom__copy">&copy; <span class="footer-year">2026</span> Ahmad Raza. All rights reserved.</p>
+        <p class="footer-bottom__copy">Designed &amp; built with care in Lahore.</p>
+        <a href="#top" class="footer-bottom__top">
+          <span>Back to top</span>
+          <span aria-hidden="true">&uarr;</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/enhancements.js"></script>
+  <script src="scripts/form.js"></script>
+  <script src="scripts/theme.js"></script>
+</body>
+</html>
