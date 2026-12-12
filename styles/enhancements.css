@@ -160,6 +160,7 @@ section[id] { scroll-margin-top: 96px; }
 }
 .footer-col__link:hover::after { transform: scaleX(1); }
 .footer-watermark {
+  white-space: nowrap;
   font-family: var(--font-sans); font-weight: 700; text-align: center;
   font-size: clamp(74px, 15.5vw, 196px); line-height: 0.95; letter-spacing: 0.01em;
   color: transparent; -webkit-text-stroke: 1px rgba(255, 255, 255, 0.09);
