@@ -246,3 +246,17 @@ section[id] { scroll-margin-top: 96px; }
 .site-nav { position: absolute; left: 50%; transform: translateX(-50%); }
 @media (max-width: 1100px) { .site-nav { position: static; transform: none; } }
 @media (max-width: 767px) { .site-header { padding-left: 18px; padding-right: 18px; } }
+
+/* Header layout: logo | nav (centre) | switch + CTA — nothing overlaps */
+.site-header__inner { display: flex; align-items: center; gap: 0; }
+.site-nav { position: static; transform: none; margin-inline: auto; }
+.ar-toggle-switch { margin-left: 20px; margin-right: 14px; }
+.site-header__cta { flex: none; }
+@media (max-width: 1180px) {
+  .site-nav { gap: 22px; padding: 12px 24px; }
+  .ar-toggle-switch { margin-left: 14px; margin-right: 10px; }
+}
+@media (max-width: 900px) {
+  .site-nav { display: none; }
+  .ar-toggle-switch { margin-left: auto; }
+}
