@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="DevsInLab software company website">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#14204d"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="1080" cy="70" r="240" fill="#2563eb" opacity="0.18"/>
+  <circle cx="80" cy="740" r="210" fill="#06b6d4" opacity="0.12"/>
+  <!-- browser window -->
+  <rect x="80" y="70" width="1040" height="660" rx="26" fill="#0f1738"/>
+  <rect x="80" y="70" width="1040" height="660" rx="26" fill="none" stroke="#2b3a75" stroke-width="2"/>
+  <rect x="80" y="70" width="1040" height="54" rx="26" fill="#131d45"/>
+  <rect x="80" y="100" width="1040" height="24" fill="#131d45"/>
+  <circle cx="118" cy="97" r="8" fill="#f87171"/><circle cx="146" cy="97" r="8" fill="#fbbf24"/><circle cx="174" cy="97" r="8" fill="#34d399"/>
+  <rect x="430" y="82" width="340" height="30" rx="15" fill="#0b1026"/>
+  <text x="600" y="103" font-family="Arial,sans-serif" font-size="16" fill="#93a5d8" text-anchor="middle">devsinlab.com</text>
+  <!-- nav -->
+  <circle cx="150" cy="178" r="24" fill="url(#acc)"/>
+  <text x="150" y="188" font-family="Arial,sans-serif" font-weight="bold" font-size="24" fill="#fff" text-anchor="middle">D</text>
+  <text x="188" y="188" font-family="Arial,sans-serif" font-weight="bold" font-size="28" fill="#ffffff">DevsInLab</text>
+  <g font-family="Arial,sans-serif" font-size="18" fill="#b9c6ee">
+    <text x="640" y="186">Home</text><text x="725" y="186">Services</text>
+    <text x="835" y="186">Solution</text><text x="945" y="186">About</text>
+  </g>
+  <!-- hero -->
+  <text x="130" y="300" font-family="Arial,sans-serif" font-weight="bold" font-size="54" fill="#ffffff">Let’s Build Something</text>
+  <text x="130" y="364" font-family="Arial,sans-serif" font-weight="bold" font-size="54" fill="#38bdf8">Smarter Together</text>
+  <text x="130" y="416" font-family="Arial,sans-serif" font-size="20" fill="#b9c6ee">We turn ideas into powerful digital solutions —</text>
+  <text x="130" y="448" font-family="Arial,sans-serif" font-size="20" fill="#b9c6ee">scalable, secure and high-performing web experiences.</text>
+  <rect x="130" y="486" width="210" height="54" rx="27" fill="url(#acc)"/>
+  <text x="235" y="520" font-family="Arial,sans-serif" font-weight="bold" font-size="19" fill="#fff" text-anchor="middle">Start a Project</text>
+  <rect x="362" y="486" width="190" height="54" rx="27" fill="none" stroke="#3b4c8f" stroke-width="2"/>
+  <text x="457" y="520" font-family="Arial,sans-serif" font-size="19" fill="#dbe6ff" text-anchor="middle">Our Services</text>
+  <!-- service cards -->
+  <g font-family="Arial,sans-serif">
+    <rect x="130" y="590" width="290" height="104" rx="18" fill="#16215c"/>
+    <text x="158" y="634" font-size="21" font-weight="bold" fill="#fff">Web Development</text>
+    <text x="158" y="666" font-size="16" fill="#93a5d8">Websites &amp; web applications</text>
+    <rect x="455" y="590" width="290" height="104" rx="18" fill="#16215c"/>
+    <text x="483" y="634" font-size="21" font-weight="bold" fill="#fff">Mobile App Dev</text>
+    <text x="483" y="666" font-size="16" fill="#93a5d8">iOS &amp; Android applications</text>
+    <rect x="780" y="590" width="290" height="104" rx="18" fill="#16215c"/>
+    <text x="808" y="634" font-size="21" font-weight="bold" fill="#fff">Software Development</text>
+    <text x="808" y="666" font-size="16" fill="#93a5d8">Custom software solutions</text>
+  </g>
+  <!-- code panel -->
+  <rect x="800" y="250" width="270" height="290" rx="20" fill="#0b1026" stroke="#2b3a75" stroke-width="2"/>
+  <g font-family="Consolas,monospace" font-size="17">
+    <text x="828" y="300" fill="#38bdf8">const devs = {</text>
+    <text x="852" y="338" fill="#dbe6ff">web: true,</text>
+    <text x="852" y="376" fill="#dbe6ff">mobile: true,</text>
+    <text x="852" y="414" fill="#dbe6ff">software: true,</text>
+    <text x="852" y="452" fill="#34d399">quality: "high"</text>
+    <text x="828" y="490" fill="#38bdf8">};</text>
+  </g>
+</svg>

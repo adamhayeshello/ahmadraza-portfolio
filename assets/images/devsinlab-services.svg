@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="DevsInLab services">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#14204d"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="1100" cy="720" r="260" fill="#2563eb" opacity="0.16"/>
+  <text x="90" y="140" font-family="Arial,sans-serif" font-weight="bold" font-size="48" fill="#ffffff">Solutions Built for</text>
+  <text x="90" y="202" font-family="Arial,sans-serif" font-weight="bold" font-size="48" fill="#38bdf8">Modern Businesses</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="90" y="270" width="320" height="330" rx="22" fill="#16215c"/>
+    <circle cx="150" cy="340" r="30" fill="url(#acc)"/>
+    <text x="150" y="352" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">&lt;/&gt;</text>
+    <text x="125" y="432" font-size="25" font-weight="bold" fill="#fff">Web Application</text>
+    <text x="125" y="466" font-size="25" font-weight="bold" fill="#fff">Development</text>
+    <text x="125" y="516" font-size="18" fill="#b9c6ee">Modern, responsive and</text>
+    <text x="125" y="546" font-size="18" fill="#b9c6ee">high-performing websites.</text>
+    <rect x="440" y="270" width="320" height="330" rx="22" fill="#16215c"/>
+    <circle cx="500" cy="340" r="30" fill="url(#acc)"/>
+    <rect x="488" y="318" width="24" height="44" rx="5" fill="none" stroke="#fff" stroke-width="4"/>
+    <text x="475" y="432" font-size="25" font-weight="bold" fill="#fff">Mobile App</text>
+    <text x="475" y="466" font-size="25" font-weight="bold" fill="#fff">Development</text>
+    <text x="475" y="516" font-size="18" fill="#b9c6ee">Feature-rich apps for</text>
+    <text x="475" y="546" font-size="18" fill="#b9c6ee">iOS and Android.</text>
+    <rect x="790" y="270" width="320" height="330" rx="22" fill="#16215c"/>
+    <circle cx="850" cy="340" r="30" fill="url(#acc)"/>
+    <text x="850" y="352" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">⚙</text>
+    <text x="825" y="432" font-size="25" font-weight="bold" fill="#fff">Custom Software</text>
+    <text x="825" y="466" font-size="25" font-weight="bold" fill="#fff">Development</text>
+    <text x="825" y="516" font-size="18" fill="#b9c6ee">Software tailored to your</text>
+    <text x="825" y="546" font-size="18" fill="#b9c6ee">business requirements.</text>
+  </g>
+  <text x="90" y="700" font-family="Arial,sans-serif" font-size="22" fill="#93a5d8">DevsInLab · Smart Software for Seamless Workflow</text>
+</svg>
