@@ -350,3 +350,5 @@ a:focus-visible .arrow-slide__icon--secondary {
     transition: none;
   }
 }
+/* Icons: Iconify (Lucide set, ISC licence) + simple-icons brand marks, inlined in HTML - no CDN runtime load. */
+.footer-social svg, .contact-social-pill svg, .social-pill svg { vertical-align: -3px; }

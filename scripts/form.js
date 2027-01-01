@@ -28,11 +28,17 @@
 
     const name = (document.getElementById("contact-name")?.value || "").trim();
     const email = (document.getElementById("contact-email")?.value || "").trim();
-    const service = document.getElementById("contact-service")?.value || "Web Development";
+    const service = document.getElementById("contact-service")?.value || "";
+    const budget = (form.elements.namedItem("budget")?.value || "").trim();
+    const timeline = (form.elements.namedItem("timeline")?.value || "").trim();
+    const honey = (form.elements.namedItem("_honey")?.value || "").trim();
     const message = (document.getElementById("contact-message")?.value || "").trim();
 
-    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !message) {
-      setStatus("Please fill in your name, a valid email address, and your project details.", false);
+    /* Honeypot filled = bot; pretend success, send nothing. */
+    if (honey) { setStatus("Thanks! Your inquiry has been sent.", true); form.reset(); return; }
+
+    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !service || !message) {
+      setStatus("Please fill in your name, a valid email address, a service, and your project details.", false);
       return;
     }
 
@@ -47,7 +53,10 @@
           name: name,
           email: email,
           service: service,
+          budget: budget || "Not specified",
+          timeline: timeline || "Not specified",
           message: message,
+          _honey: honey,
           _subject: "New Project Inquiry: " + service + " — " + name,
           _template: "table",
           _captcha: "false"
@@ -62,6 +71,8 @@
       const subject = encodeURIComponent("Project Inquiry: " + service + " — " + name);
       const body = encodeURIComponent(
         "Name: " + name + "\nEmail: " + email + "\nService: " + service +
+        (budget ? "\nBudget: " + budget : "") +
+        (timeline ? "\nTimeline: " + timeline : "") +
         "\n\nProject Details:\n" + message);
       setStatus("Direct sending hiccupped — opening your email app instead so your inquiry still reaches me.", false);
       window.location.href = "mailto:" + INQUIRY_EMAIL + "?subject=" + subject + "&body=" + body;

@@ -70,7 +70,10 @@
       </a>
 
       <nav class="site-nav" aria-label="Primary">
-        <a href="work.html" class="site-nav__link">
+        <a href="index.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Home</span>
+        </a>
+        <a href="work.html" class="site-nav__link is-active" aria-current="page">
           <span class="roll-text" data-roll-text>Work</span>
         </a>
         <a href="services.html" class="site-nav__link">
@@ -81,6 +84,9 @@
         </a>
         <a href="contact.html" class="site-nav__link">
           <span class="roll-text" data-roll-text>Contact</span>
+        </a>
+        <a href="cv.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>CV</span>
         </a>
       </nav>
 
@@ -124,10 +130,12 @@
   <!-- Mobile Navigation Drawer -->
   <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
     <nav class="mobile-drawer__links" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-drawer__link">Home</a>
       <a href="work.html" class="mobile-drawer__link">Work</a>
       <a href="services.html" class="mobile-drawer__link">Services</a>
       <a href="about.html" class="mobile-drawer__link">About</a>
       <a href="contact.html" class="mobile-drawer__link">Contact</a>
+      <a href="cv.html" class="mobile-drawer__link">CV</a>
     </nav>
 
     <a
@@ -158,8 +166,8 @@
       sixteen furnished spaces, open the floor plans, isolate each floor and finish on the rooftop terrace.
       It turns a listing into an experience a buyer remembers.</p>
       <p style="margin-top:26px;display:flex;gap:18px;flex-wrap:wrap">
-        <a href="https://velora-villa.vercel.app" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Explore the Live Villa ↗</a>
-        <a href="work.html" style="color:var(--color-white);font-weight:600;font-family:var(--font-body);font-size:15px">← Back to Work</a>
+        <a href="work.html" style="color:var(--color-white);font-weight:600;font-family:var(--font-body);font-size:15px">← All Projects</a>
+        <a href="https://velora-villa.vercel.app" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Visit Live Site ↗</a>
       </p>
       <p style="margin-top:14px;font-size:14px;opacity:.75">Tip: scroll slowly on the live site to watch the house being built, then drag to orbit it at dusk. Deep links like #room=living and #stage=3 open a room or construction stage directly.</p>
     </div></section>
@@ -185,9 +193,9 @@
         a guided tour, 2D floor plans for ground, first and rooftop levels, and floor isolation so buyers
         understand the layout, not just the look. Performance was treated as a feature: the 3D loads lazily,
         renders are WebP and below the fold, and phones start on a lighter quality tier — the initial load
-        was cut by about 70% without losing the dusk realism.</p>
+        stays light without losing the dusk realism.</p>
       </div>
-      <img src="assets/images/velora-villa.svg" alt="Velora Villa modern house at dusk" loading="lazy" style="width:100%;max-width:560px;justify-self:center;border-radius:24px;display:block" />
+      <img src="assets/images/velora-villa.svg" alt="Velora Villa modern house at dusk" width="1200" height="800" style="width:100%;max-width:560px;justify-self:center;border-radius:24px;display:block" />
     </div></div></div></section>
 
     <section class="page-section" style="padding-bottom:90px"><div class="container">
@@ -196,24 +204,26 @@
         <p class="page-section__sub">A complete interactive showcase — built, optimised and verified live.</p>
       </div>
       <div class="pg-grid">
-        <div class="pg-card"><div class="pg-card__icon">🏠</div><h3>Real-Time 3D House</h3>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g></svg></div><h3>Real-Time 3D House</h3>
           <p>A procedural Three.js villa — no heavy model file — with wood slats, stone, marble and glass materials, soft shadows and warm dusk lighting.</p></div>
-        <div class="pg-card"><div class="pg-card__icon">🏗️</div><h3>Scroll Construction Story</h3>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 12l-9.373 9.373a1 1 0 0 1-3.001-3L12 9m6 6l4-4"/><path d="m21.5 11.5l-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"/></g></svg></div><h3>Scroll Construction Story</h3>
           <p>Eight build stages driven by scroll, from empty site to finished home, with camera shots matched to a presentation board.</p></div>
-        <div class="pg-card"><div class="pg-card__icon">🚶</div><h3>Room Walkthrough</h3>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M10 21H2m8-18H7a2 2 0 0 0-2 2v16m9-9h.01"/><path d="M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992zm3 0h-3"/></g></svg></div><h3>Room Walkthrough</h3>
           <p>Walk sixteen furnished spaces with a guided tour, hotspots, keyboard and touch controls, and deep links straight to a room.</p></div>
-        <div class="pg-card"><div class="pg-card__icon">📐</div><h3>Floor Plans &amp; Layers</h3>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></g></svg></div><h3>Floor Plans &amp; Layers</h3>
           <p>Ground, first and rooftop plans with floor isolation and a section cut, so the layout reads as clearly as the facade.</p></div>
-        <div class="pg-card"><div class="pg-card__icon">🌆</div><h3>Day &amp; Dusk</h3>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2v2m2.837 12.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715M16 12a4 4 0 0 0-4-4m7-3l-1.256 1.256M20 12h2"/></svg></div><h3>Day &amp; Dusk</h3>
           <p>One tap moves the house from daylight to a dusk scene — glowing windows, cove light lines, garden uplights and pool reflections.</p></div>
-        <div class="pg-card"><div class="pg-card__icon">⚡</div><h3>Fast on Phones</h3>
-          <p>Lazy 3D, WebP renders, deferred effects and quality tiers cut the initial load by about 70%, keeping the experience smooth on mobile.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z"/></svg></div><h3>Fast on Phones</h3>
+          <p>Lazy 3D, WebP renders, deferred effects and quality tiers keep the initial load light and the experience smooth on mobile.</p></div>
       </div>
       <p style="margin-top:36px;display:flex;gap:18px;flex-wrap:wrap;justify-content:center">
-        <a href="https://velora-villa.vercel.app" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Explore the Live Villa ↗</a>
-        <a href="https://velora-villa.vercel.app/#room=living" target="_blank" rel="noopener noreferrer" style="color:var(--color-white);font-weight:600;font-family:var(--font-body);font-size:15px">Jump Into the Living Room ↗</a>
+        <a href="https://velora-villa.vercel.app" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Visit Live Site ↗</a>
+        <a href="project-ma-technocam.html" style="color:var(--color-white);font-weight:600;font-family:var(--font-body);font-size:15px">Next Project →</a>
       </p>
     </div></section>
+
+  </main>
 
   <footer class="site-footer">
     <div class="container footer__inner">
@@ -253,10 +263,10 @@
             high-converting online stores, and custom digital tools.
           </p>
           <div class="footer-socials">
-            <a class="footer-social" href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a class="footer-social" href="https://www.linkedin.com/in/ahmadrazaa-dev" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a class="footer-social" href="https://www.instagram.com/adamhayes.dev" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a class="footer-social" href="https://www.threads.net/@ahmadraaza.dev" target="_blank" rel="noopener noreferrer">Threads</a>
+            <a class="footer-social" href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a>
+            <a class="footer-social" href="https://www.linkedin.com/in/ahmadrazaa-dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037c-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85c3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.06 2.06 0 0 1-2.063-2.065a2.064 2.064 0 1 1 2.063 2.065m1.782 13.019H3.555V9h3.564zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg> LinkedIn</a>
+            <a class="footer-social" href="https://www.instagram.com/adamhayes.dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></svg> Instagram</a>
+            <a class="footer-social" href="https://www.threads.net/@ahmadraaza.dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586c-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543c1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735c.798.361 1.348 1.204 1.348 2.47c0 3.387-3.907 5.232-7.22 5.232c-4.885 0-8.077-3.207-8.077-8.424c0-6.392 4.223-10.487 9.9-10.487c3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0C6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066c4.878 0 9.809-2.846 9.809-7.716c0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453c0-1.483 1.822-1.934 3.606-1.934c.678 0 1.34.045 1.927.173c-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg> Threads</a>
             <a class="footer-social" href="mailto:ahmadraaza.dev@gmail.com">ahmadraaza.dev@gmail.com</a>
           </div>
         </div>
@@ -311,7 +321,6 @@
 
   <script src="scripts/main.js"></script>
   <script src="scripts/enhancements.js"></script>
-  <script src="scripts/form.js"></script>
   <script src="scripts/theme.js"></script>
 </body>
 </html>

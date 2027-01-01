@@ -244,3 +244,22 @@ html[data-theme="light"] .site-nav {
   border-color: rgba(13, 21, 38, 0.08);
   box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), 0 8px 24px rgba(30,64,255,0.08);
 }
+
+/* Work sidebar - day mode */
+html[data-theme="light"] .work-sidebar {
+  background: rgba(255,255,255,0.72); border-color: rgba(30,64,255,0.16);
+  box-shadow: 0 14px 34px rgba(30,64,255,0.10);
+}
+html[data-theme="light"] .work-tab:hover { background: rgba(30,64,255,0.08); }
+html[data-theme="light"] .work-tab__count { background: rgba(30,64,255,0.09); border-color: rgba(30,64,255,0.16); }
+html[data-theme="light"] .work-tab.is-active {
+  background: #1e40ff; color: #fff; box-shadow: 0 12px 28px rgba(30,64,255,0.32);
+}
+html[data-theme="light"] .work-tab.is-active .work-tab__count { background: rgba(255,255,255,0.22); color: #fff; }
+html[data-theme="light"] .work-tab:focus-visible { outline-color: #1e40ff; }
+html[data-theme="light"] .work-empty {
+  background: rgba(255,255,255,0.6); border-color: rgba(30,64,255,0.22);
+}
+@media (max-width: 920px) {
+  html[data-theme="light"] .work-sidebar { background: rgba(255,255,255,0.82); }
+}

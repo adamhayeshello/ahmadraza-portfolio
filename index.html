@@ -80,6 +80,9 @@
       </a>
 
       <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" class="site-nav__link is-active" aria-current="page">
+          <span class="roll-text" data-roll-text>Home</span>
+        </a>
         <a href="work.html" class="site-nav__link">
           <span class="roll-text" data-roll-text>Work</span>
         </a>
@@ -91,6 +94,9 @@
         </a>
         <a href="contact.html" class="site-nav__link">
           <span class="roll-text" data-roll-text>Contact</span>
+        </a>
+        <a href="cv.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>CV</span>
         </a>
       </nav>
 
@@ -106,14 +112,14 @@
             class="arrow-slide__icon arrow-slide__icon--primary"
             width="24"
             height="24"
-          />
+          loading="lazy" />
           <img
             src="assets/images/arrow-white.png"
             alt=""
             class="arrow-slide__icon arrow-slide__icon--secondary"
             width="24"
             height="24"
-          />
+          loading="lazy" />
         </span>
       </a>
 
@@ -134,10 +140,12 @@
   <!-- Mobile Navigation Drawer -->
   <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
     <nav class="mobile-drawer__links" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-drawer__link">Home</a>
       <a href="work.html" class="mobile-drawer__link">Work</a>
       <a href="services.html" class="mobile-drawer__link">Services</a>
       <a href="about.html" class="mobile-drawer__link">About</a>
       <a href="contact.html" class="mobile-drawer__link">Contact</a>
+      <a href="cv.html" class="mobile-drawer__link">CV</a>
     </nav>
 
     <a
@@ -152,7 +160,7 @@
           class="arrow-slide__icon arrow-slide__icon--primary"
           width="24"
           height="24"
-        />
+        loading="lazy" />
       </span>
     </a>
   </div>
@@ -171,6 +179,7 @@
             width="800"
             height="800"
             loading="eager"
+            fetchpriority="high"
           />
         </div>
       </div>
@@ -184,6 +193,7 @@
               class="section-badge__icon"
               width="8"
               height="8"
+              loading="eager"
             />
             <span>Web Developer</span>
           </p>
@@ -213,14 +223,14 @@
                 class="arrow-slide__icon arrow-slide__icon--primary"
                 width="24"
                 height="24"
-              />
+              loading="lazy" />
               <img
                 src="assets/images/arrow-dark.png"
                 alt=""
                 class="arrow-slide__icon arrow-slide__icon--secondary"
                 width="24"
                 height="24"
-              />
+              loading="lazy" />
             </span>
           </a>
 
@@ -246,87 +256,152 @@
       <div class="banner-bar" aria-hidden="true"></div>
     </section>
 
-    <!-- About Section -->
-    <section class="about-section" id="about-me" aria-labelledby="about-heading">
-      <div class="container about-section__inner">
-        <div class="about-layout">
-          <aside class="about-aside">
-            <p class="section-badge">
-              <img
-                src="assets/images/sparkle-dot.svg"
-                alt=""
-                class="section-badge__icon"
-                width="8"
-                height="8"
-              />
-              <span>About Me</span>
-            </p>
-
-            <div class="about-portrait">
-              <img
-                src="assets/images/about-portrait.jpg"
-                alt="Ahmad Raza studio portrait"
-                width="264"
-                height="249"
-              />
+    <!-- Featured Projects -->
+    <section class="featured-project" id="featured-project" aria-labelledby="featured-heading">
+      <div class="container">
+        <p class="section-badge">
+          <img src="assets/images/sparkle-dot.svg" alt="" class="section-badge__icon" width="8" height="8" loading="lazy" />
+          <span>Featured Projects</span>
+        </p>
+        <h2 id="featured-heading" class="display-h2" style="margin:18px 0 36px">
+          Projects <span class="display-h2-italic">built &amp; shipped</span>
+        </h2>
+        <article class="featured-card" style="margin-top:28px">
+          <div class="featured-card__media">
+            <img src="assets/images/milo-ai-cover.svg" alt="Milo AI website" width="1280" height="720" loading="lazy" />
+          </div>
+          <div class="featured-card__body">
+            <span class="featured-card__cat">Shopify App · AI Chatbot</span>
+            <h3>Milo AI</h3>
+            <p>A Shopify AI shopping assistant with an animated robot widget, an embedded
+            glassy dashboard and automatic store learning. Milo answers customers in English,
+            Urdu and Roman Urdu from the store's own products and policies.</p>
+            <div class="pg-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Shopify App</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">AI Chatbot</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Roman Urdu</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Live Demo</span>
             </div>
-
-            <!-- Place your PDF resume at assets/Ahmad-Raza-CV.pdf for the Download CV button -->
-            <div class="about-actions">
-              <a
-                href="contact.html"
-                class="about-btn about-btn--accent"
-              >
-                <span class="roll-text" data-roll-text>Let's Talk</span>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17L17 7M17 17V7H7" />
-                </svg>
+            <div class="featured-card__actions">
+              <a href="project-milo-ai.html" class="btn-pill btn-pill--light">
+                <span class="roll-text" data-roll-text>View Case Study</span>
               </a>
-
-              <a
-                href="cv.html"
-                class="about-btn about-btn--outline"
-              >
-                <span class="roll-text" data-roll-text>View CV</span>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 4v11m0 0-4-4m4 4 4-4M4 19h16" />
-                </svg>
+              <a href="https://ai-milo.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-text-link">
+                <span class="roll-text" data-roll-text>Try Live Demo ↗</span>
               </a>
-            </div>
-          </aside>
-
-          <div class="about-content">
-            <div class="about-story" data-scroll-reveal-container>
-              <div class="about-bio">
-                <p class="about-bio__text" data-scroll-words>
-                  With a passion for creating professional business websites and
-                  transforming ideas into powerful digital experiences, I aim to build more
-                  than just websites — I love creating digital spaces where brands can
-                  grow, businesses can connect, and ideas can become reality.
-                </p>
-                <p class="about-bio__text" data-scroll-words>
-                  I believe every great business deserves a strong digital presence, and
-                  I'm here to help make that happen. Now, let me introduce you to the
-                  person behind the pixels -
-                </p>
-              </div>
-
-              <div class="about-intro-block">
-                <h2 id="about-heading" class="about-name-headline" data-scroll-headline>
-                  <span class="about-name-prefix" data-scroll-words>Hello, My Name is</span>
-                  <span class="about-name-creative" data-scroll-words>AhmadRaza!</span>
-                </h2>
-                <p class="about-personality" data-scroll-chars>
-                  I'm from Lahore, Pakistan — endlessly curious, obsessed with fresh ideas,
-                  and always chasing that spark of turning rough thoughts into something real
-                  on screen. Whether I'm geeking out over new web craft, experimenting late
-                  at night, or diving into something outside my comfort zone, I'm always
-                  learning, always creating, and always down for something new.
-                </p>
-              </div>
             </div>
           </div>
-        </div>
+        </article>
+        <article class="featured-card" style="margin-top:28px">
+          <div class="featured-card__media">
+            <img src="assets/images/velora-cover.svg" alt="VÉLORA luxury perfume bottle" width="1200" height="800" loading="lazy" />
+          </div>
+          <div class="featured-card__body">
+            <span class="featured-card__cat">Next.js · Luxury E-Commerce</span>
+            <h3>VÉLORA — The Art of Fragrance</h3>
+            <p>A luxury perfume store built as a complete Next.js application — an
+            animated scent journey with cap, spray and evolving notes, product
+            collections, cart, engraving atelier, gift builder and a scent-finder quiz.</p>
+            <div class="pg-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Next.js</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">TypeScript</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">GSAP · Three.js</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Live Project</span>
+            </div>
+            <div class="featured-card__actions">
+              <a href="project-velora.html" class="btn-pill btn-pill--light">
+                <span class="roll-text" data-roll-text>View Case Study</span>
+              </a>
+              <a href="https://velora-next-gamma.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-text-link">
+                <span class="roll-text" data-roll-text>Visit Live Site ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="featured-card" style="margin-top:28px">
+          <div class="featured-card__media">
+            <img src="assets/images/restohub.svg" alt="RestoHub restaurant management dashboard" width="1200" height="800" loading="lazy" />
+          </div>
+          <div class="featured-card__body">
+            <span class="featured-card__cat">Next.js · Restaurant Management System</span>
+            <h3>RestoHub — Run the Whole Restaurant</h3>
+            <p>One live system for the entire restaurant: customers order from a beautiful
+            menu page, and every order flows instantly into the POS, kitchen display, floor
+            plan, inventory and reports — no paper tickets, no lost orders, no guesswork.</p>
+            <div class="pg-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Next.js · TypeScript</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">POS &amp; Kitchen Display</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Roles &amp; Permissions</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Live Demo</span>
+            </div>
+            <div class="featured-card__actions">
+              <a href="project-restohub.html" class="btn-pill btn-pill--light">
+                <span class="roll-text" data-roll-text>View Case Study</span>
+              </a>
+              <a href="https://restohub-ivory.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-text-link">
+                <span class="roll-text" data-roll-text>Try Live Demo ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="featured-card" style="margin-top:28px">
+          <div class="featured-card__media">
+            <img src="assets/images/velora-villa.svg" alt="Velora Villa interactive 3D modern house at dusk" width="1200" height="800" loading="lazy" />
+          </div>
+          <div class="featured-card__body">
+            <span class="featured-card__cat">Three.js · Interactive 3D Architecture</span>
+            <h3>Velora Villa — A Modern Villa, Alive in 3D</h3>
+            <p>Scroll to watch a two-storey villa being built stage by stage, orbit it at dusk,
+            open the floor plans and walk through sixteen furnished rooms to the rooftop terrace —
+            a property showcase that feels like visiting, not browsing.</p>
+            <div class="pg-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">React · TypeScript · Three.js</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">360° Orbit &amp; Walkthrough</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Scroll Construction Story</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Live Demo</span>
+            </div>
+            <div class="featured-card__actions">
+              <a href="project-velora-villa.html" class="btn-pill btn-pill--light">
+                <span class="roll-text" data-roll-text>View Case Study</span>
+              </a>
+              <a href="https://velora-villa.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-text-link">
+                <span class="roll-text" data-roll-text>Explore Live Villa ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="featured-card" style="margin-top:28px">
+          <div class="featured-card__media">
+            <img src="assets/images/ma-technocam-cover.svg" alt="MA TechnoCam jewellery CAD and CAM studio website" width="1200" height="800" loading="lazy" />
+          </div>
+          <div class="featured-card__body">
+            <span class="featured-card__cat">Jewellery CAD &amp; CAM · Dubai / Ajman</span>
+            <h3>MA TechnoCam — Jewellery CAD &amp; CAM Studio</h3>
+            <p>A luxury studio website for MA TechnoCam in Dubai and Ajman, presenting
+            bespoke jewellery CAD design, 3D wax models, casting and enamel art in a dark,
+            gold-led presentation.</p>
+            <div class="pg-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Jewellery CAD</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">3D Wax Models</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Casting &amp; Enamel</span>
+              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Live Project</span>
+            </div>
+            <div class="featured-card__actions">
+              <a href="project-ma-technocam.html" class="btn-pill btn-pill--light">
+                <span class="roll-text" data-roll-text>View Case Study</span>
+              </a>
+              <a href="https://ma-technocam.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-text-link">
+                <span class="roll-text" data-roll-text>Visit Live Site ↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+        <p class="body-md" style="margin-top:36px">
+          Smaller experiments and mini builds live in my project library.
+          <a href="https://adamhayeshello.github.io/AR_project/" target="_blank" rel="noopener noreferrer" class="btn-text-link">
+            <span class="roll-text" data-roll-text>More small projects ↗</span>
+          </a>
+        </p>
       </div>
     </section>
 
@@ -355,7 +430,7 @@
                 class="section-badge__icon"
                 width="8"
                 height="8"
-              />
+              loading="lazy" />
               <span>Services</span>
             </p>
 
@@ -366,14 +441,17 @@
 
           <p class="main-services-header__copy body-md">
             From custom WordPress and high-converting online stores to Framer websites and
-            full redesigns — tailored web solutions built for speed and growth.
+            full redesigns — tailored web solutions built for speed and growth, with custom
+            Elementor widgets and plugins, AI chatbots, dashboards and management systems,
+            maintenance, performance optimisation and on-page and local SEO available
+            alongside every build.
           </p>
         </div>
 
         <div class="main-services-grid">
           <!-- 01: WordPress Development -->
           <article class="main-service-card" data-service-card>
-            <a class="card-stretch" href="services.html#wordpress" aria-label="View service details"></a>
+            <a class="card-stretch" href="services.html#wordpress" aria-label="View WordPress Development service details"></a>
             <img
               src="assets/images/main-wordpress.jpg"
               alt="WordPress Development workstation"
@@ -402,7 +480,7 @@
 
           <!-- 02: WooCommerce Development -->
           <article class="main-service-card" data-service-card>
-            <a class="card-stretch" href="services.html#woocommerce" aria-label="View service details"></a>
+            <a class="card-stretch" href="services.html#woocommerce" aria-label="View WooCommerce Development service details"></a>
             <img
               src="assets/images/main-woocommerce.jpg"
               alt="WooCommerce Development workstation"
@@ -431,7 +509,7 @@
 
           <!-- 03: Shopify Store Development -->
           <article class="main-service-card" data-service-card>
-            <a class="card-stretch" href="services.html#shopify" aria-label="View service details"></a>
+            <a class="card-stretch" href="services.html#shopify" aria-label="View Shopify Store Development service details"></a>
             <img
               src="assets/images/main-shopify.jpg"
               alt="Shopify Store Development workstation"
@@ -460,7 +538,7 @@
 
           <!-- 04: Framer Development -->
           <article class="main-service-card" data-service-card>
-            <a class="card-stretch" href="services.html#framer" aria-label="View service details"></a>
+            <a class="card-stretch" href="services.html#framer" aria-label="View Framer Development service details"></a>
             <img
               src="assets/images/main-framer.jpg"
               alt="Framer Development workstation"
@@ -489,7 +567,7 @@
 
           <!-- 05: Website Design & Landing Pages -->
           <article class="main-service-card" data-service-card>
-            <a class="card-stretch" href="services.html" aria-label="View service details"></a>
+            <a class="card-stretch" href="services.html" aria-label="View Website Design and Landing Pages service details"></a>
             <img
               src="assets/images/main-design-landing.jpg"
               alt="Website Design and Landing Pages workstation"
@@ -518,7 +596,7 @@
 
           <!-- 06: Website Redesign -->
           <article class="main-service-card" data-service-card>
-            <a class="card-stretch" href="services.html" aria-label="View service details"></a>
+            <a class="card-stretch" href="services.html" aria-label="View Website Redesign service details"></a>
             <img
               src="assets/images/main-redesign.jpg"
               alt="Website Redesign workstation"
@@ -547,349 +625,6 @@
         </div>
       </div>
     </section>
-
-    <!-- Services Section -->
-    <section class="services-section" id="Services" aria-labelledby="services-heading">
-      <div class="container services-section__inner">
-        <div class="services-header">
-          <p class="section-badge">
-            <img
-              src="assets/images/sparkle-dot.svg"
-              alt=""
-              class="section-badge__icon"
-              width="8"
-              height="8"
-            />
-            <span>Explore More Services</span>
-          </p>
-
-          <h2 id="services-heading" class="display-h2">
-            Beyond <span class="display-h2-italic">Websites</span>
-          </h2>
-
-          <div class="services-header__subrow">
-            <p class="services-header__copy body-md">
-              More than just website development — I also build custom tools, improve website
-              performance, and create solutions that help businesses work smarter.
-            </p>
-
-            <a
-              href="contact.html"
-              class="btn-text-link services-header__cta"
-            >
-              <span class="roll-text" data-roll-text>Book A Call</span>
-              <span class="arrow-slide" aria-hidden="true">
-                <img
-                  src="assets/images/arrow-white.svg"
-                  alt=""
-                  class="arrow-slide__icon arrow-slide__icon--primary"
-                  width="24"
-                  height="24"
-                />
-                <img
-                  src="assets/images/arrow-white.svg"
-                  alt=""
-                  class="arrow-slide__icon arrow-slide__icon--secondary"
-                  width="24"
-                  height="24"
-                />
-              </span>
-            </a>
-          </div>
-        </div>
-
-        <div class="services-list" role="region" aria-label="Services accordion">
-          <!-- Service 01: Custom Elementor Widgets & Plugin Development -->
-          <article class="service-item" data-service-item>
-            <div class="service-item__row">
-              <div class="service-item__left">
-                <button
-                  type="button"
-                  class="service-item__trigger"
-                  data-service-trigger
-                  aria-expanded="false"
-                  aria-controls="service-panel-1"
-                >
-                  <span class="service-item__num">01.</span>
-                  <span class="service-item__title-lines">
-                    <span class="service-item__title-sans">Custom Elementor Widgets &amp;</span>
-                    <span class="service-item__title-italic">Plugin Development</span>
-                  </span>
-                </button>
-
-                <div class="service-item__body-collapse" id="service-panel-1">
-                  <div class="service-item__body-inner">
-                    <p class="service-item__desc body-md">
-                      Developing custom Elementor widgets and WordPress plugins to add
-                      unique functionality and extend website capabilities.
-                    </p>
-                    <ul class="service-item__bullets">
-                      <li class="service-item__bullet body-md">Custom Elementor Widgets</li>
-                      <li class="service-item__bullet body-md">Bespoke WordPress Plugins</li>
-                      <li class="service-item__bullet body-md">Clean &amp; Secure Code Architecture</li>
-                      <li class="service-item__bullet body-md">Third-Party API Integrations</li>
-                      <li class="service-item__bullet body-md">Seamless Theme Compatibility</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              <div class="service-item__media-wrap">
-                <div class="service-item__media-inner">
-                  <img
-                    src="assets/images/service-wordpress-dev.jpg"
-                    alt="Custom Elementor Widgets and Plugin Development preview"
-                    class="service-item__img"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Service 02: AI Chatbot Development -->
-          <article class="service-item" data-service-item>
-            <div class="service-item__row">
-              <div class="service-item__left">
-                <button
-                  type="button"
-                  class="service-item__trigger"
-                  data-service-trigger
-                  aria-expanded="false"
-                  aria-controls="service-panel-2"
-                >
-                  <span class="service-item__num">02.</span>
-                  <span class="service-item__title-lines">
-                    <span class="service-item__title-sans">AI Chatbot</span>
-                    <span class="service-item__title-italic">Development</span>
-                  </span>
-                </button>
-
-                <div class="service-item__body-collapse" id="service-panel-2">
-                  <div class="service-item__body-inner">
-                    <p class="service-item__desc body-md">
-                      Building AI-powered chatbots that answer customer questions, provide
-                      useful information, and improve website interactions.
-                    </p>
-                    <ul class="service-item__bullets">
-                      <li class="service-item__bullet body-md">Custom AI Knowledge Base</li>
-                      <li class="service-item__bullet body-md">24/7 Automated Customer Support</li>
-                      <li class="service-item__bullet body-md">Lead Capture &amp; Booking Flows</li>
-                      <li class="service-item__bullet body-md">Smooth Website Widget Integration</li>
-                      <li class="service-item__bullet body-md">Fast &amp; Natural Responses</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              <div class="service-item__media-wrap">
-                <div class="service-item__media-inner">
-                  <img
-                    src="assets/images/service-framer-dev.png"
-                    alt="AI Chatbot Development preview"
-                    class="service-item__img"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Service 03: Dashboard & Management Systems -->
-          <article class="service-item" data-service-item>
-            <div class="service-item__row">
-              <div class="service-item__left">
-                <button
-                  type="button"
-                  class="service-item__trigger"
-                  data-service-trigger
-                  aria-expanded="false"
-                  aria-controls="service-panel-3"
-                >
-                  <span class="service-item__num">03.</span>
-                  <span class="service-item__title-lines">
-                    <span class="service-item__title-sans">Dashboard &amp;</span>
-                    <span class="service-item__title-italic">Management Systems</span>
-                  </span>
-                </button>
-
-                <div class="service-item__body-collapse" id="service-panel-3">
-                  <div class="service-item__body-inner">
-                    <p class="service-item__desc body-md">
-                      Developing custom dashboards and web-based management systems to
-                      organize business operations, manage data, and simplify workflows.
-                    </p>
-                    <ul class="service-item__bullets">
-                      <li class="service-item__bullet body-md">Custom Admin Dashboards</li>
-                      <li class="service-item__bullet body-md">Role-Based User Access</li>
-                      <li class="service-item__bullet body-md">Data Tracking &amp; Reporting</li>
-                      <li class="service-item__bullet body-md">Workflow Automation Tools</li>
-                      <li class="service-item__bullet body-md">Scalable Database Architecture</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              <div class="service-item__media-wrap">
-                <div class="service-item__media-inner">
-                  <img
-                    src="assets/images/service-woocommerce-dev.jpg"
-                    alt="Dashboard and Management Systems preview"
-                    class="service-item__img"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Service 04: Website Maintenance & Support -->
-          <article class="service-item" data-service-item>
-            <div class="service-item__row">
-              <div class="service-item__left">
-                <button
-                  type="button"
-                  class="service-item__trigger"
-                  data-service-trigger
-                  aria-expanded="false"
-                  aria-controls="service-panel-4"
-                >
-                  <span class="service-item__num">04.</span>
-                  <span class="service-item__title-lines">
-                    <span class="service-item__title-sans">Website Maintenance &amp;</span>
-                    <span class="service-item__title-italic">Support</span>
-                  </span>
-                </button>
-
-                <div class="service-item__body-collapse" id="service-panel-4">
-                  <div class="service-item__body-inner">
-                    <p class="service-item__desc body-md">
-                      Keeping websites secure, updated, and running smoothly through regular
-                      maintenance, technical fixes, and ongoing support.
-                    </p>
-                    <ul class="service-item__bullets">
-                      <li class="service-item__bullet body-md">Core, Theme &amp; Plugin Updates</li>
-                      <li class="service-item__bullet body-md">Security Monitoring &amp; Backups</li>
-                      <li class="service-item__bullet body-md">Bug Fixes &amp; Troubleshooting</li>
-                      <li class="service-item__bullet body-md">Uptime &amp; Health Checks</li>
-                      <li class="service-item__bullet body-md">Priority Ongoing Support</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              <div class="service-item__media-wrap">
-                <div class="service-item__media-inner">
-                  <img
-                    src="assets/images/service-shopify-dev.jpg"
-                    alt="Website Maintenance and Support preview"
-                    class="service-item__img"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Service 05: Speed & Performance Optimization -->
-          <article class="service-item" data-service-item>
-            <div class="service-item__row">
-              <div class="service-item__left">
-                <button
-                  type="button"
-                  class="service-item__trigger"
-                  data-service-trigger
-                  aria-expanded="false"
-                  aria-controls="service-panel-5"
-                >
-                  <span class="service-item__num">05.</span>
-                  <span class="service-item__title-lines">
-                    <span class="service-item__title-sans">Speed &amp; Performance</span>
-                    <span class="service-item__title-italic">Optimization</span>
-                  </span>
-                </button>
-
-                <div class="service-item__body-collapse" id="service-panel-5">
-                  <div class="service-item__body-inner">
-                    <p class="service-item__desc body-md">
-                      Improving website loading speed, performance, and overall user
-                      experience through technical optimization.
-                    </p>
-                    <ul class="service-item__bullets">
-                      <li class="service-item__bullet body-md">Core Web Vitals Tuning</li>
-                      <li class="service-item__bullet body-md">Caching &amp; Asset Minification</li>
-                      <li class="service-item__bullet body-md">Image &amp; Media Compression</li>
-                      <li class="service-item__bullet body-md">Database &amp; Script Cleanup</li>
-                      <li class="service-item__bullet body-md">Faster Mobile &amp; Desktop Load Times</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              <div class="service-item__media-wrap">
-                <div class="service-item__media-inner">
-                  <img
-                    src="assets/images/service-landing-page.png"
-                    alt="Speed and Performance Optimization preview"
-                    class="service-item__img"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Service 06: On-Page & Local SEO -->
-          <article class="service-item" data-service-item>
-            <div class="service-item__row">
-              <div class="service-item__left">
-                <button
-                  type="button"
-                  class="service-item__trigger"
-                  data-service-trigger
-                  aria-expanded="false"
-                  aria-controls="service-panel-6"
-                >
-                  <span class="service-item__num">06.</span>
-                  <span class="service-item__title-lines">
-                    <span class="service-item__title-sans">On-Page &amp;</span>
-                    <span class="service-item__title-italic">Local SEO</span>
-                  </span>
-                </button>
-
-                <div class="service-item__body-collapse" id="service-panel-6">
-                  <div class="service-item__body-inner">
-                    <p class="service-item__desc body-md">
-                      Optimizing website content, structure, and local search presence to
-                      improve search visibility and help businesses reach their target
-                      audience.
-                    </p>
-                    <ul class="service-item__bullets">
-                      <li class="service-item__bullet body-md">On-Page Structure &amp; Meta Tags</li>
-                      <li class="service-item__bullet body-md">Schema Markup &amp; Technical SEO</li>
-                      <li class="service-item__bullet body-md">Google Business &amp; Local Signals</li>
-                      <li class="service-item__bullet body-md">Keyword &amp; Content Alignment</li>
-                      <li class="service-item__bullet body-md">Search Console &amp; Indexing Setup</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-
-              <div class="service-item__media-wrap">
-                <div class="service-item__media-inner">
-                  <img
-                    src="assets/images/service-website-redesign.png"
-                    alt="On-Page and Local SEO preview"
-                    class="service-item__img"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
     </div>
 
     <!-- Way of Approach Section -->
@@ -906,7 +641,7 @@
                     class="section-badge__icon"
                     width="8"
                     height="8"
-                  />
+                  loading="lazy" />
                   <span>My Working Process</span>
                 </p>
 
@@ -918,7 +653,7 @@
 
               <p class="approach-header__copy body-md">
                 Every successful project starts with a clear understanding of the goals. My
-                process keeps everything organized, from initial planning to final delivery.
+                process keeps everything organised, from initial planning to final delivery.
               </p>
             </div>
 
@@ -953,7 +688,7 @@
 
                 <article class="approach-step" data-approach-step="3">
                   <span class="approach-step__num">04.</span>
-                  <h3 class="approach-step__title">Test &amp; Optimize</h3>
+                  <h3 class="approach-step__title">Test &amp; Optimise</h3>
                   <p class="approach-step__desc">
                     Testing every feature, fixing issues, improving performance, and
                     ensuring a consistent experience across devices.
@@ -986,120 +721,81 @@
       </div>
     </section>
 
-    <!-- Featured Projects -->
-    <section class="featured-project" id="featured-project" aria-labelledby="featured-heading">
-      <div class="container">
-        <p class="section-badge">
-          <img src="assets/images/sparkle-dot.svg" alt="" class="section-badge__icon" width="8" height="8" />
-          <span>Featured Projects</span>
-        </p>
-        <h2 id="featured-heading" class="display-h2" style="margin:18px 0 36px">
-          A complete site I <span class="display-h2-italic">built &amp; shipped</span>
-        </h2>
-        <article class="featured-card" style="margin-top:28px">
-          <div class="featured-card__media">
-            <img src="assets/images/milo-ai-cover.svg" alt="Milo AI website" loading="lazy" />
-          </div>
-          <div class="featured-card__body">
-            <span class="featured-card__cat">Shopify App · AI Chatbot</span>
-            <h3>Milo AI</h3>
-            <p>A Shopify AI shopping assistant with an animated robot widget, an embedded
-            glassy dashboard and automatic store learning. Milo answers customers in English,
-            Urdu and Roman Urdu from the store's own products and policies.</p>
-            <div class="pg-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Shopify App</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">AI Chatbot</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Roman Urdu</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Live Demo</span>
+    <!-- About Section -->
+    <section class="about-section" id="about-me" aria-labelledby="about-heading">
+      <div class="container about-section__inner">
+        <div class="about-layout">
+          <aside class="about-aside">
+            <p class="section-badge">
+              <img
+                src="assets/images/sparkle-dot.svg"
+                alt=""
+                class="section-badge__icon"
+                width="8"
+                height="8"
+              loading="lazy" />
+              <span>About Me</span>
+            </p>
+
+            <div class="about-portrait">
+              <img
+                src="assets/images/about-portrait.jpg"
+                alt="Ahmad Raza studio portrait"
+                width="264"
+                height="249"
+                loading="lazy"
+              />
             </div>
-            <div class="featured-card__actions">
-              <a href="project-milo-ai.html" class="btn-pill btn-pill--light">
-                <span class="roll-text" data-roll-text>View Case Study</span>
+
+            <!-- Place your PDF resume at assets/Ahmad-Raza-CV.pdf for the Download CV button -->
+            <div class="about-actions">
+              <a
+                href="contact.html"
+                class="about-btn about-btn--accent"
+              >
+                <span class="roll-text" data-roll-text>Let's Talk</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M17 17V7H7" />
+                </svg>
               </a>
-              <a href="https://ai-milo.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-text-link">
-                <span class="roll-text" data-roll-text>Try Live Demo ↗</span>
-              </a>
-            </div>
-          </div>
-        </article>
-        <article class="featured-card" style="margin-top:28px">
-          <div class="featured-card__media">
-            <img src="assets/images/velora-cover.svg" alt="VÉLORA luxury perfume bottle" loading="lazy" />
-          </div>
-          <div class="featured-card__body">
-            <span class="featured-card__cat">Next.js · Luxury E-Commerce</span>
-            <h3>VÉLORA — The Art of Fragrance</h3>
-            <p>A luxury perfume store built as a complete Next.js application — an
-            animated scent journey with cap, spray and evolving notes, product
-            collections, cart, engraving atelier, gift builder and a scent-finder quiz.</p>
-            <div class="pg-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Next.js</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">TypeScript</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">GSAP · Three.js</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Live Project</span>
-            </div>
-            <div class="featured-card__actions">
-              <a href="project-velora.html" class="btn-pill btn-pill--light">
-                <span class="roll-text" data-roll-text>View Case Study</span>
-              </a>
-              <a href="https://velora-next-gamma.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-text-link">
-                <span class="roll-text" data-roll-text>Visit Live Site ↗</span>
+
+              <a
+                href="cv.html"
+                class="about-btn about-btn--outline"
+              >
+                <span class="roll-text" data-roll-text>View CV</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 4v11m0 0-4-4m4 4 4-4M4 19h16" />
+                </svg>
               </a>
             </div>
-          </div>
-        </article>
-        <article class="featured-card" style="margin-top:28px">
-          <div class="featured-card__media">
-            <img src="assets/images/restohub.svg" alt="RestoHub restaurant management dashboard" loading="lazy" />
-          </div>
-          <div class="featured-card__body">
-            <span class="featured-card__cat">Next.js · Restaurant Management System</span>
-            <h3>RestoHub — Run the Whole Restaurant</h3>
-            <p>One live system for the entire restaurant: customers order from a beautiful
-            menu page, and every order flows instantly into the POS, kitchen display, floor
-            plan, inventory and reports — no paper tickets, no lost orders, no guesswork.</p>
-            <div class="pg-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Next.js · TypeScript</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">POS &amp; Kitchen Display</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Roles &amp; Permissions</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Live Demo</span>
-            </div>
-            <div class="featured-card__actions">
-              <a href="project-restohub.html" class="btn-pill btn-pill--light">
-                <span class="roll-text" data-roll-text>View Case Study</span>
-              </a>
-              <a href="https://restohub-ivory.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-text-link">
-                <span class="roll-text" data-roll-text>Try Live Demo ↗</span>
-              </a>
-            </div>
-          </div>
-        </article>
-        <article class="featured-card" style="margin-top:28px">
-          <div class="featured-card__media">
-            <img src="assets/images/velora-villa.svg" alt="Velora Villa interactive 3D modern house at dusk" loading="lazy" />
-          </div>
-          <div class="featured-card__body">
-            <span class="featured-card__cat">Three.js · Interactive 3D Architecture</span>
-            <h3>Velora Villa — A Modern Villa, Alive in 3D</h3>
-            <p>Scroll to watch a two-storey villa being built stage by stage, orbit it at dusk,
-            open the floor plans and walk through sixteen furnished rooms to the rooftop terrace —
-            a property showcase that feels like visiting, not browsing.</p>
-            <div class="pg-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">React · TypeScript · Three.js</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">360° Orbit &amp; Walkthrough</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Scroll Construction Story</span>
-              <span class="pg-tag" style="font-family:var(--font-body);font-size:12.5px;color:var(--color-white-90);border:1px solid var(--border-subtle);border-radius:999px;padding:5px 13px">Live Demo</span>
-            </div>
-            <div class="featured-card__actions">
-              <a href="project-velora-villa.html" class="btn-pill btn-pill--light">
-                <span class="roll-text" data-roll-text>View Case Study</span>
-              </a>
-              <a href="https://velora-villa.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-text-link">
-                <span class="roll-text" data-roll-text>Explore Live Villa ↗</span>
-              </a>
+          </aside>
+
+          <div class="about-content">
+            <div class="about-story" data-scroll-reveal-container>
+              <div class="about-intro-block">
+                <h2 id="about-heading" class="about-name-headline" data-scroll-headline>
+                  <span class="about-name-prefix" data-scroll-words>Hello, I&rsquo;m</span>
+                  <span class="about-name-creative" data-scroll-words>AhmadRaza</span>
+                </h2>
+                <p class="about-personality" data-scroll-chars>
+                  I&rsquo;m a web developer based in Lahore, Pakistan, working with businesses
+                  worldwide. I build professional websites and online stores that help brands
+                  grow, connect with their customers and turn ideas into a strong digital
+                  presence.
+                </p>
+              </div>
+
+              <div class="about-bio">
+                <p class="about-bio__text" data-scroll-words>
+                  I stay curious about new web craft and keep learning with every project —
+                  testing fresh ideas, refining the details and choosing the approach that
+                  best serves each client&rsquo;s goals.
+                </p>
+              </div>
             </div>
           </div>
-        </article>
+        </div>
       </div>
     </section>
 
@@ -1115,7 +811,7 @@
                 class="section-badge__icon"
                 width="8"
                 height="8"
-              />
+              loading="lazy" />
               <span>Languages &amp; Tech Stack</span>
             </p>
             <h2 id="stack-heading" class="display-h2">
@@ -1125,7 +821,7 @@
 
           <p class="stack-header__copy body-md">
             Core front-end languages alongside modern CMS platforms, e-commerce engines,
-            and optimization tools I use to ship fast, scalable web experiences.
+            and optimisation tools I use to ship fast, scalable web experiences.
           </p>
         </div>
       </div>
@@ -1183,7 +879,7 @@
               class="section-badge__icon"
               width="8"
               height="8"
-            />
+            loading="lazy" />
             <span>FAQ</span>
           </p>
 
@@ -1193,7 +889,7 @@
 
           <p class="faq-aside__copy body-md">
             Quick answers on timelines, platforms, custom features, and ongoing support
-            before we kick off your project.
+            before your project begins.
           </p>
         </aside>
 
@@ -1241,7 +937,7 @@
               <div class="faq-item__answer-inner">
                 <p class="faq-item__answer">
                   It depends on your goals: Shopify or WooCommerce is best for selling
-                  products online, WordPress shines for flexible content and custom
+                  products online, WordPress is well suited to flexible content and custom
                   plugins, and Framer is ideal for fast, interactive brand and SaaS
                   experiences. I recommend the right fit on our discovery call.
                 </p>
@@ -1268,7 +964,7 @@
                 <p class="faq-item__answer">
                   Yes. Every redesign includes URL mapping, clean 301 redirects where
                   needed, proper heading hierarchy, metadata preservation, and Core Web
-                  Vitals optimization so your search visibility improves instead of dropping.
+                  Vitals optimisation so your search visibility improves instead of dropping.
                 </p>
               </div>
             </div>
@@ -1291,7 +987,7 @@
             <div class="faq-item__answer-wrap" id="faq-panel-4">
               <div class="faq-item__answer-inner">
                 <p class="faq-item__answer">
-                  Absolutely. Beyond standard themes, I develop custom Elementor widgets,
+                  Yes. Beyond standard themes, I develop custom Elementor widgets,
                   WordPress plugins, web-based dashboards, and AI chatbots tailored to
                   automate customer questions and streamline your operations.
                 </p>
@@ -1318,7 +1014,7 @@
                 <p class="faq-item__answer">
                   Yes — every launch includes post-launch handover guidance, and you can
                   opt into ongoing maintenance for regular updates, backups, security
-                  checks, speed optimization, and new feature additions.
+                  checks, speed optimisation, and new feature additions.
                 </p>
               </div>
             </div>
@@ -1339,17 +1035,17 @@
                 class="section-badge__icon"
                 width="8"
                 height="8"
-              />
+              loading="lazy" />
               <span>Contact</span>
             </p>
 
             <h2 id="contact-heading" class="display-h2">
-              Let's Build Something <span class="display-h2-italic">Great</span>
+              Tell Me About <span class="display-h2-italic">Your Project</span>
             </h2>
 
             <p class="contact-info__copy body-md">
-              Ready to launch a new website, upgrade your store, or build a custom web
-              tool? Send a quick message and I will reply with honest advice and a clear next step.
+              Fill in the form with a few details about your website, store or custom web
+              tool, and I will reply with honest advice and a clear next step.
             </p>
           </div>
 
@@ -1382,30 +1078,20 @@
               </button>
             </div>
 
-            <div class="contact-detail-item">
-              <div class="contact-detail-item__meta">
-                <span class="contact-detail-item__label">Start a Project</span>
-                <a
-                  href="contact.html"
-                  class="contact-detail-item__value"
-                >
-                  Send an Inquiry &nearr;
-                </a>
-              </div>
-            </div>
           </div>
 
           <!-- Update social profile URLs with your own links -->
           <div class="contact-socials" aria-label="Social links">
-            <a href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer" class="contact-social-pill">GitHub</a>
-            <a href="https://www.linkedin.com/in/ahmadrazaa-dev" target="_blank" rel="noopener noreferrer" class="contact-social-pill">LinkedIn</a>
-            <a href="https://www.instagram.com/adamhayes.dev" target="_blank" rel="noopener noreferrer" class="contact-social-pill">Instagram</a>
-            <a href="https://www.threads.net/@ahmadraaza.dev" target="_blank" rel="noopener noreferrer" class="contact-social-pill">Threads</a>
+            <a href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer" class="contact-social-pill"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a>
+            <a href="https://www.linkedin.com/in/ahmadrazaa-dev" target="_blank" rel="noopener noreferrer" class="contact-social-pill"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037c-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85c3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.06 2.06 0 0 1-2.063-2.065a2.064 2.064 0 1 1 2.063 2.065m1.782 13.019H3.555V9h3.564zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg> LinkedIn</a>
+            <a href="https://www.instagram.com/adamhayes.dev" target="_blank" rel="noopener noreferrer" class="contact-social-pill"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></svg> Instagram</a>
+            <a href="https://www.threads.net/@ahmadraaza.dev" target="_blank" rel="noopener noreferrer" class="contact-social-pill"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586c-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543c1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735c.798.361 1.348 1.204 1.348 2.47c0 3.387-3.907 5.232-7.22 5.232c-4.885 0-8.077-3.207-8.077-8.424c0-6.392 4.223-10.487 9.9-10.487c3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0C6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066c4.878 0 9.809-2.846 9.809-7.716c0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453c0-1.483 1.822-1.934 3.606-1.934c.678 0 1.34.045 1.927.173c-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg> Threads</a>
           </div>
         </div>
 
         <div class="contact-form-card">
           <form class="contact-form" id="contact-form" novalidate>
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <div class="contact-form__row">
               <div class="form-field">
                 <label for="contact-name" class="form-field__label">Your Name</label>
@@ -1415,6 +1101,7 @@
                   type="text"
                   class="form-field__input"
                   placeholder="Ahmad Raza"
+                  autocomplete="name"
                   required
                 />
               </div>
@@ -1427,6 +1114,7 @@
                   type="email"
                   class="form-field__input"
                   placeholder="you@company.com"
+                  autocomplete="email"
                   required
                 />
               </div>
@@ -1435,15 +1123,41 @@
             <div class="form-field">
               <label for="contact-service" class="form-field__label">Service Needed</label>
               <select id="contact-service" name="service" class="form-field__select">
+                <option value="" selected>Select a service</option>
                 <option value="WordPress Development">WordPress Development</option>
                 <option value="WooCommerce Development">WooCommerce Development</option>
                 <option value="Shopify Store Development">Shopify Store Development</option>
                 <option value="Framer Development">Framer Development</option>
-                <option value="Website Design & Landing Pages">Website Design &amp; Landing Pages</option>
+                <option value="Website Design &amp; Landing Pages">Website Design &amp; Landing Pages</option>
                 <option value="Website Redesign">Website Redesign</option>
                 <option value="Custom Plugins / AI Chatbot / Dashboard">Custom Plugins / AI Chatbot / Dashboard</option>
-                <option value="Speed & SEO Optimization">Speed &amp; SEO Optimization</option>
+                <option value="Speed &amp; SEO Optimisation">Speed &amp; SEO Optimisation</option>
               </select>
+            </div>
+
+            <div class="contact-form__row">
+              <div class="form-field">
+                <label for="contact-budget" class="form-field__label">Budget (optional)</label>
+                <select id="contact-budget" name="budget" class="form-field__select">
+                  <option value="" selected>Select an option</option>
+                  <option value="Under £500">Under £500</option>
+                  <option value="£500–£1,500">£500–£1,500</option>
+                  <option value="£1,500–£5,000">£1,500–£5,000</option>
+                  <option value="£5,000+">£5,000+</option>
+                  <option value="Not sure yet">Not sure yet</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-timeline" class="form-field__label">Timeline (optional)</label>
+                <select id="contact-timeline" name="timeline" class="form-field__select">
+                  <option value="" selected>Select an option</option>
+                  <option value="As soon as possible">As soon as possible</option>
+                  <option value="2–4 weeks">2–4 weeks</option>
+                  <option value="1–2 months">1–2 months</option>
+                  <option value="Flexible">Flexible</option>
+                </select>
+              </div>
             </div>
 
             <div class="form-field">
@@ -1458,7 +1172,7 @@
             </div>
 
             <button type="submit" class="btn-pill btn-pill--accent contact-form__submit">
-              <span class="roll-text" data-roll-text>Send Inquiry</span>
+              <span class="roll-text" data-roll-text>Send Enquiry</span>
               <span class="arrow-slide" aria-hidden="true">
                 <img
                   src="assets/images/arrow-white.svg"
@@ -1466,14 +1180,14 @@
                   class="arrow-slide__icon arrow-slide__icon--primary"
                   width="24"
                   height="24"
-                />
+                loading="lazy" />
                 <img
                   src="assets/images/arrow-white.svg"
                   alt=""
                   class="arrow-slide__icon arrow-slide__icon--secondary"
                   width="24"
                   height="24"
-                />
+                loading="lazy" />
               </span>
             </button>
 
@@ -1503,8 +1217,8 @@
         <a href="contact.html" class="btn-pill btn-pill--light">
           <span class="roll-text" data-roll-text>Start a Project</span>
           <span class="arrow-slide" aria-hidden="true">
-            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--primary" width="24" height="24" />
-            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--secondary" width="24" height="24" />
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--primary" width="24" height="24" loading="lazy" />
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--secondary" width="24" height="24" loading="lazy" />
           </span>
         </a>
       </div>
@@ -1528,10 +1242,10 @@
             high-converting online stores, and custom digital tools.
           </p>
           <div class="footer-socials">
-            <a class="footer-social" href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a class="footer-social" href="https://www.linkedin.com/in/ahmadrazaa-dev" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a class="footer-social" href="https://www.instagram.com/adamhayes.dev" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a class="footer-social" href="https://www.threads.net/@ahmadraaza.dev" target="_blank" rel="noopener noreferrer">Threads</a>
+            <a class="footer-social" href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a>
+            <a class="footer-social" href="https://www.linkedin.com/in/ahmadrazaa-dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037c-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85c3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.06 2.06 0 0 1-2.063-2.065a2.064 2.064 0 1 1 2.063 2.065m1.782 13.019H3.555V9h3.564zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg> LinkedIn</a>
+            <a class="footer-social" href="https://www.instagram.com/adamhayes.dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></svg> Instagram</a>
+            <a class="footer-social" href="https://www.threads.net/@ahmadraaza.dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586c-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543c1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735c.798.361 1.348 1.204 1.348 2.47c0 3.387-3.907 5.232-7.22 5.232c-4.885 0-8.077-3.207-8.077-8.424c0-6.392 4.223-10.487 9.9-10.487c3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0C6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066c4.878 0 9.809-2.846 9.809-7.716c0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453c0-1.483 1.822-1.934 3.606-1.934c.678 0 1.34.045 1.927.173c-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg> Threads</a>
             <a class="footer-social" href="mailto:ahmadraaza.dev@gmail.com">ahmadraaza.dev@gmail.com</a>
           </div>
         </div>

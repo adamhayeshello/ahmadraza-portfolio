@@ -70,10 +70,13 @@
       </a>
 
       <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Home</span>
+        </a>
         <a href="work.html" class="site-nav__link">
           <span class="roll-text" data-roll-text>Work</span>
         </a>
-        <a href="services.html" class="site-nav__link is-active">
+        <a href="services.html" class="site-nav__link is-active" aria-current="page">
           <span class="roll-text" data-roll-text>Services</span>
         </a>
         <a href="about.html" class="site-nav__link">
@@ -81,6 +84,9 @@
         </a>
         <a href="contact.html" class="site-nav__link">
           <span class="roll-text" data-roll-text>Contact</span>
+        </a>
+        <a href="cv.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>CV</span>
         </a>
       </nav>
 
@@ -124,10 +130,12 @@
   <!-- Mobile Navigation Drawer -->
   <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
     <nav class="mobile-drawer__links" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-drawer__link">Home</a>
       <a href="work.html" class="mobile-drawer__link">Work</a>
       <a href="services.html" class="mobile-drawer__link">Services</a>
       <a href="about.html" class="mobile-drawer__link">About</a>
       <a href="contact.html" class="mobile-drawer__link">Contact</a>
+      <a href="cv.html" class="mobile-drawer__link">CV</a>
     </nav>
 
     <a
@@ -155,23 +163,30 @@
             <span>Services</span>
           </p>
       <h1 class="page-hero__title">Everything your brand<br />needs <em>online.</em></h1>
-      <p class="page-hero__sub">From a brand-new store to a faster, friendlier version of the
-      site you already have — tailored solutions built for speed, beauty, and growth.</p>
+      <p class="page-hero__sub">From a new online store to a faster, more effective version of the
+      site you already have — services built for speed, clarity and growth.</p>
     </div></section>
 
     <section class="page-section"><div class="container">
+      <div class="page-section__head">
+        <p class="section-badge">
+            <img src="assets/images/sparkle-dot.svg" alt="" class="section-badge__icon" width="8" height="8" loading="lazy" />
+            <span>What I Do</span>
+          </p>
+        <h2 class="display-h2" style="margin-top:18px">Services for <span class="display-h2-italic">new and growing businesses</span></h2>
+      </div>
       <div class="pg-grid">
-        <div class="pg-card" id="wordpress" style="scroll-margin-top:110px"><div class="pg-card__icon">🧩</div><h3>WordPress Development</h3>
+        <div class="pg-card" id="wordpress" style="scroll-margin-top:110px"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2"/><rect width="8" height="8" x="14" y="2" rx="1"/></g></svg></div><h3>WordPress Development</h3>
           <p>Custom themes, Elementor widgets and bespoke plugins with clean, secure code your team can manage with confidence.</p><ul class="pg-list"><li>Custom Elementor Widgets</li><li>Bespoke WordPress Plugins</li><li>Clean &amp; Secure Code Architecture</li><li>Third-Party API Integrations</li></ul></div>
-        <div class="pg-card" id="woocommerce" style="scroll-margin-top:110px"><div class="pg-card__icon">🛒</div><h3>WooCommerce Stores</h3>
+        <div class="pg-card" id="woocommerce" style="scroll-margin-top:110px"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m2.05 2.05l1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"/><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"/><circle cx="18" cy="20" r="2"/><circle cx="8" cy="20" r="2"/></g></svg></div><h3>WooCommerce Stores</h3>
           <p>Online stores with smooth product browsing, a fast cart, and a checkout that helps customers finish their order.</p><ul class="pg-list"><li>Custom Storefront Design</li><li>Instant AJAX Cart</li><li>Conversion-Focused Checkout</li><li>Mobile-First Product Pages</li></ul></div>
-        <div class="pg-card" id="shopify" style="scroll-margin-top:110px"><div class="pg-card__icon">🛍️</div><h3>Shopify Development</h3>
-          <p>Custom Liquid sections and mobile-first storefronts that tell your product story beautifully and sell with less friction.</p><ul class="pg-list"><li>Shopify 2.0 Sections</li><li>Custom Liquid Development</li><li>Product Storytelling</li><li>Mobile UX &amp; CRO</li></ul></div>
-        <div class="pg-card" id="framer" style="scroll-margin-top:110px"><div class="pg-card__icon">🎨</div><h3>Framer Websites</h3>
+        <div class="pg-card" id="shopify" style="scroll-margin-top:110px"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5m8.774-10.69a1.12 1.12 0 0 0-1.549 0a2.5 2.5 0 0 1-3.451 0a1.12 1.12 0 0 0-1.548 0a2.5 2.5 0 0 1-3.452 0a1.12 1.12 0 0 0-1.549 0a2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></g></svg></div><h3>Shopify Development</h3>
+          <p>Custom Liquid sections and mobile-first storefronts that present your products clearly and make buying straightforward.</p><ul class="pg-list"><li>Shopify 2.0 Sections</li><li>Custom Liquid Development</li><li>Product Storytelling</li><li>Mobile UX &amp; CRO</li></ul></div>
+        <div class="pg-card" id="framer" style="scroll-margin-top:110px"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M22 6H2m20 12H2M6 2v20M18 2v20"/></svg></div><h3>Framer Websites</h3>
           <p>Crisp, animated brand and SaaS websites with a CMS you can update yourself — no developer needed for everyday changes.</p><ul class="pg-list"><li>Landing Pages That Convert</li><li>CMS Collections</li><li>Smooth Motion Design</li><li>Figma to Framer Builds</li></ul></div>
-        <div class="pg-card" id="chatbots" style="scroll-margin-top:110px"><div class="pg-card__icon">🤖</div><h3>AI Chatbots &amp; Dashboards</h3>
-          <p>Friendly AI assistants trained on your store that answer customers day and night, plus simple dashboards to run your business.</p><ul class="pg-list"><li>Custom AI Knowledge Base</li><li>24/7 Automated Support</li><li>Lead Capture &amp; Booking Flows</li><li>Custom Admin Dashboards</li></ul></div>
-        <div class="pg-card" id="speed-seo" style="scroll-margin-top:110px"><div class="pg-card__icon">⚡</div><h3>Speed, SEO &amp; Care</h3>
+        <div class="pg-card" id="chatbots" style="scroll-margin-top:110px"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2m16 0h2m-7-1v2m-6-2v2"/></g></svg></div><h3>AI Chatbots &amp; Dashboards</h3>
+          <p>AI assistants trained on your store content that answer customer questions at any hour, plus clear dashboards for managing your business.</p><ul class="pg-list"><li>Custom AI Knowledge Base</li><li>24/7 Automated Support</li><li>Lead Capture &amp; Booking Flows</li><li>Custom Admin Dashboards</li></ul></div>
+        <div class="pg-card" id="speed-seo" style="scroll-margin-top:110px"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m12 14l4-4M3.34 19a10 10 0 1 1 17.32 0"/></svg></div><h3>Speed, SEO &amp; Care</h3>
           <p>Performance tuning, technical SEO and ongoing maintenance so your site stays fast, secure, and easy to find on Google.</p><ul class="pg-list"><li>Core Web Vitals Tuning</li><li>On-Page &amp; Local SEO</li><li>Security, Backups &amp; Updates</li><li>Priority Ongoing Support</li></ul></div>
       </div>
     </div></section>
@@ -182,14 +197,15 @@
             <img src="assets/images/sparkle-dot.svg" alt="" class="section-badge__icon" width="8" height="8" />
             <span>How It Works</span>
           </p>
-        <h2 class="display-h2" style="margin-top:18px">A simple, <span class="display-h2-italic">friendly process</span></h2>
-        <p>No jargon, no surprises. You'll always know what's happening and what comes next.</p>
+        <h2 class="display-h2" style="margin-top:18px">A clear, <span class="display-h2-italic">structured process</span></h2>
+        <p>Every stage is explained in plain language, so you always know what is happening and what comes next.</p>
       </div>
       <div class="pg-steps">
-        <div class="pg-step"><b>01</b><h3>Discovery call</h3><p>We talk goals, pages, and platform. I recommend the right fit — honestly, with no upselling.</p></div>
-        <div class="pg-step"><b>02</b><h3>Design &amp; build</h3><p>You see real progress early and often, with clean, reliable code underneath everything.</p></div>
-        <div class="pg-step"><b>03</b><h3>Launch</h3><p>Speed checks, SEO basics, and mobile testing before your site goes live for the world.</p></div>
-        <div class="pg-step"><b>04</b><h3>Support</h3><p>Friendly handover guidance, plus optional care plans for updates, backups, and fixes.</p></div>
+        <div class="pg-step"><b>01</b><h3>Discover</h3><p>We discuss your goals, your customers and the pages or features you need, and I recommend the platform that fits your business.</p></div>
+        <div class="pg-step"><b>02</b><h3>Define</h3><p>We agree the scope, structure and timeline in writing before any design or development begins, so there are no surprises later.</p></div>
+        <div class="pg-step"><b>03</b><h3>Design &amp; Develop</h3><p>I design and build your website or store with clean, maintainable code, and share progress with you at each stage for feedback.</p></div>
+        <div class="pg-step"><b>04</b><h3>Test &amp; Optimise</h3><p>Before launch, I test the site on mobile, tablet and desktop, and optimise loading speed, accessibility and on-page SEO.</p></div>
+        <div class="pg-step"><b>05</b><h3>Launch &amp; Support</h3><p>Your site goes live with a clear handover, and ongoing support is available for updates, backups and improvements.</p></div>
       </div>
     </div></section>
   </main>
@@ -208,8 +224,8 @@
         <a href="contact.html" class="btn-pill btn-pill--light">
           <span class="roll-text" data-roll-text>Start a Project</span>
           <span class="arrow-slide" aria-hidden="true">
-            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--primary" width="24" height="24" />
-            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--secondary" width="24" height="24" />
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--primary" width="24" height="24" loading="lazy" />
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--secondary" width="24" height="24" loading="lazy" />
           </span>
         </a>
       </div>
@@ -233,10 +249,10 @@
             high-converting online stores, and custom digital tools.
           </p>
           <div class="footer-socials">
-            <a class="footer-social" href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a class="footer-social" href="https://www.linkedin.com/in/ahmadrazaa-dev" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a class="footer-social" href="https://www.instagram.com/adamhayes.dev" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a class="footer-social" href="https://www.threads.net/@ahmadraaza.dev" target="_blank" rel="noopener noreferrer">Threads</a>
+            <a class="footer-social" href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a>
+            <a class="footer-social" href="https://www.linkedin.com/in/ahmadrazaa-dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037c-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85c3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.06 2.06 0 0 1-2.063-2.065a2.064 2.064 0 1 1 2.063 2.065m1.782 13.019H3.555V9h3.564zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg> LinkedIn</a>
+            <a class="footer-social" href="https://www.instagram.com/adamhayes.dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></svg> Instagram</a>
+            <a class="footer-social" href="https://www.threads.net/@ahmadraaza.dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586c-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543c1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735c.798.361 1.348 1.204 1.348 2.47c0 3.387-3.907 5.232-7.22 5.232c-4.885 0-8.077-3.207-8.077-8.424c0-6.392 4.223-10.487 9.9-10.487c3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0C6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066c4.878 0 9.809-2.846 9.809-7.716c0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453c0-1.483 1.822-1.934 3.606-1.934c.678 0 1.34.045 1.927.173c-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg> Threads</a>
             <a class="footer-social" href="mailto:ahmadraaza.dev@gmail.com">ahmadraaza.dev@gmail.com</a>
           </div>
         </div>
@@ -291,7 +307,6 @@
 
   <script src="scripts/main.js"></script>
   <script src="scripts/enhancements.js"></script>
-  <script src="scripts/form.js"></script>
   <script src="scripts/theme.js"></script>
 </body>
 </html>

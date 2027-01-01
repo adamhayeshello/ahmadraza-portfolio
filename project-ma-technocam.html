@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MA TechnoCam Case Study — AR · Ahmad Raza</title>
+  <meta name="description" content="Case study: MA TechnoCam, a four-page luxury website by Ahmad Raza for a Dubai/Ajman jewellery CAD studio — CAD design, 3D wax models, casting and enamel art in a brown, black and gold design." />
+  <script>try{if(localStorage.getItem('ar-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:ital,wght@0,400;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/global.css" />
+  <link rel="stylesheet" href="styles/sections.css" />
+  <link rel="stylesheet" href="styles/sections-complete.css" />
+  <link rel="stylesheet" href="styles/enhancements.css" />
+  <link rel="stylesheet" href="styles/pages.css" />
+  <link rel="stylesheet" href="styles/theme.css" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="canonical" href="https://ahmadrazaa.vercel.app/project-ma-technocam" />
+  <meta property="og:title" content="MA TechnoCam Case Study — AR · Ahmad Raza" />
+  <meta property="og:description" content="Case study: MA TechnoCam, a four-page luxury website by Ahmad Raza for a Dubai/Ajman jewellery CAD studio — CAD design, 3D wax models, casting and enamel art in a brown, black and gold design." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ahmadrazaa.vercel.app/project-ma-technocam" />
+  <meta property="og:image" content="https://ahmadrazaa.vercel.app/assets/images/ma-technocam-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+  <!-- Preloader 5-Column Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__col" style="--col-index: 0"></div>
+    <div class="preloader__col" style="--col-index: 1"></div>
+    <div class="preloader__col" style="--col-index: 2"></div>
+    <div class="preloader__col" style="--col-index: 3"></div>
+    <div class="preloader__col" style="--col-index: 4"></div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-logo" aria-label="AR Home">
+        <span class="site-logo__emblem" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="arLogoBg" x1="2" y1="2" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1A1514" />
+                <stop offset="100%" stop-color="#070404" />
+              </linearGradient>
+              <radialGradient id="arLogoGlow" cx="0.82" cy="0.82" r="0.7">
+                <stop offset="0%" stop-color="#FB4504" stop-opacity="0.34" />
+                <stop offset="100%" stop-color="#FB4504" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="arLogoStroke" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="rgba(255,255,255,0.28)" />
+                <stop offset="55%" stop-color="rgba(255,255,255,0.08)" />
+                <stop offset="100%" stop-color="rgba(251,69,4,0.45)" />
+              </linearGradient>
+            </defs>
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="url(#arLogoBg)" />
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="url(#arLogoGlow)" />
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" stroke="url(#arLogoStroke)" stroke-width="1" />
+            <!-- Geometric Studio Apex & Spark -->
+            <path d="M9.5 24.5L17 8.5L24.5 24.5H21.2L17 15.2L12.8 24.5H9.5Z" fill="#FFFFFF" />
+            <path d="M17 18.8C17.25 20.35 18.45 21.55 20 21.8C18.45 22.05 17.25 23.25 17 24.8C16.75 23.25 15.55 22.05 14 21.8C15.55 21.55 16.75 20.35 17 18.8Z" fill="#FB4504" />
+          </svg>
+        </span>
+        <span class="site-logo__wordmark">
+          <span class="site-logo__a">A</span><span class="site-logo__r">R</span><span class="site-logo__dot" aria-hidden="true">.</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Home</span>
+        </a>
+        <a href="work.html" class="site-nav__link is-active" aria-current="page">
+          <span class="roll-text" data-roll-text>Work</span>
+        </a>
+        <a href="services.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Services</span>
+        </a>
+        <a href="about.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>About</span>
+        </a>
+        <a href="contact.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Contact</span>
+        </a>
+        <a href="cv.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>CV</span>
+        </a>
+      </nav>
+
+      <a
+        href="contact.html"
+        class="btn-pill btn-pill--accent site-header__cta"
+      >
+        <span class="roll-text" data-roll-text>Let's Talk</span>
+        <span class="arrow-slide" aria-hidden="true">
+          <img
+            src="assets/images/arrow-white.png"
+            alt=""
+            class="arrow-slide__icon arrow-slide__icon--primary"
+            width="24"
+            height="24"
+          />
+          <img
+            src="assets/images/arrow-white.png"
+            alt=""
+            class="arrow-slide__icon arrow-slide__icon--secondary"
+            width="24"
+            height="24"
+          />
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="mobile-menu-toggle"
+        id="mobile-menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span class="mobile-menu-toggle__bar"></span>
+        <span class="mobile-menu-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer__links" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-drawer__link">Home</a>
+      <a href="work.html" class="mobile-drawer__link">Work</a>
+      <a href="services.html" class="mobile-drawer__link">Services</a>
+      <a href="about.html" class="mobile-drawer__link">About</a>
+      <a href="contact.html" class="mobile-drawer__link">Contact</a>
+      <a href="cv.html" class="mobile-drawer__link">CV</a>
+    </nav>
+
+    <a
+      href="contact.html"
+      class="btn-pill btn-pill--accent"
+    >
+      <span>Let's Talk</span>
+      <span class="arrow-slide" aria-hidden="true">
+        <img
+          src="assets/images/arrow-white.png"
+          alt=""
+          class="arrow-slide__icon arrow-slide__icon--primary"
+          width="24"
+          height="24"
+        />
+      </span>
+    </a>
+  </div>
+
+  <main id="top">
+
+    <section class="page-hero"><div class="container">
+      <p class="section-badge"><img src="assets/images/sparkle-dot.svg" alt="" class="section-badge__icon" width="8" height="8" /><span>Case Study · Jewellery CAD &amp; CAM</span></p>
+      <h1 class="page-hero__title">MA TechnoCam</h1>
+      <p class="page-hero__sub">MA TechnoCam is a jewellery CAD studio based in Dubai/Ajman, working across
+      CAD design, 3D wax models, casting and enamel art. I built its four-page luxury website to present that
+      craft the way the studio presents a finished piece: dark, rich and precise, in brown, black and gold —
+      with every service given room to breathe and a clear path to a quote enquiry.</p>
+      <p style="margin-top:26px;display:flex;gap:18px;flex-wrap:wrap">
+        <a href="work.html" style="color:var(--color-white);font-weight:600;font-family:var(--font-body);font-size:15px">← All Projects</a>
+        <a href="https://ma-technocam.vercel.app" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Visit Live Site ↗</a>
+      </p>
+    </div></section>
+
+    <section class="page-section"><div class="container">
+      <div class="pg-stats">
+        <div class="pg-stat"><b>4 Pages</b><span>A complete luxury website for the studio</span></div>
+        <div class="pg-stat"><b>Dubai · Ajman</b><span>Studio base presented on the site</span></div>
+        <div class="pg-stat"><b>CAD → CAM</b><span>Design, wax model, casting and enamel</span></div>
+        <div class="pg-stat"><b>Live</b><span>ma-technocam.vercel.app</span></div>
+      </div>
+    </div></section>
+
+    <section class="page-section"><div class="container"><div style="background:linear-gradient(135deg,#171009,#2b1a0c 55%,#4a2e14);border-radius:28px;padding:48px 44px;box-shadow:0 30px 60px rgba(23,16,9,.35)"><div class="pg-split">
+      <div>
+        <h2 class="page-section__title" style="text-align:left;color:#fff">From a sketch of an idea to cast metal</h2>
+        <p style="margin-top:18px;color:#f0dfc8">Jewellery CAD work is invisible by nature — hours of precise
+        digital modelling that a client only sees once a piece exists. The website makes that process visible:
+        CAD design services first, then 3D wax models, casting and enamel art, each with its own section so a
+        trade visitor understands exactly what the studio can take on.</p>
+        <p style="margin-top:14px;color:#f0dfc8">The design language matches the work. Deep brown and black
+        surfaces, gold detailing and generous spacing give the pages a luxury feel without slowing them down,
+        and the mobile layout keeps the same character with a proper hamburger menu. A contact and quote
+        enquiry path is never more than a tap away.</p>
+      </div>
+      <img src="assets/images/ma-technocam-cover.svg" alt="MA TechnoCam gold ring line art" width="1200" height="800" style="width:100%;max-width:560px;justify-self:center;border-radius:24px;display:block" />
+    </div></div></div></section>
+
+    <section class="page-section" style="padding-bottom:90px"><div class="container">
+      <div class="page-section__head">
+        <h2 class="page-section__title">Inside MA TechnoCam</h2>
+        <p class="page-section__sub">A luxury studio website — designed and built around the craft it presents.</p>
+      </div>
+      <div class="pg-grid">
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M10.5 3L8 9l4 13l4-13l-2.5-6"/><path d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3zM2 9h20"/></g></svg></div><h3>Jewellery CAD Design</h3>
+          <p>The studio's CAD design services presented clearly — what is designed, how a piece begins as a precise digital model, and why that precision matters before anything is made.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7l8.7 5l8.7-5M12 22V12"/></g></svg></div><h3>3D Wax Models</h3>
+          <p>A dedicated section for 3D wax models, showing how a CAD design becomes a physical wax piece ready for the next stage of production.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0a5 5 0 0 1 1-3a1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></svg></div><h3>Casting</h3>
+          <p>Casting explained as part of the same journey, so trade visitors can follow a design from screen to wax to cast metal in one place.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 22a1 1 0 0 1 0-20a10 9 0 0 1 10 9a5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/></g></svg></div><h3>Enamel Art</h3>
+          <p>Enamel work given its own moment in the design, with colour and finish treated as craft rather than an afterthought.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="12" height="20" x="6" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></g></svg></div><h3>Luxury, Mobile-First Design</h3>
+          <p>A rich brown, black and gold design across four pages, with a proper mobile hamburger menu and layouts checked so headings never hide behind imagery.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect width="20" height="16" x="2" y="4" rx="2"/></g></svg></div><h3>Contact &amp; Quote Enquiry</h3>
+          <p>A clear contact and quote enquiry path on every page, so a visitor who likes the work can start a conversation without hunting for details.</p></div>
+      </div>
+      <p style="margin-top:36px;display:flex;gap:18px;flex-wrap:wrap;justify-content:center">
+        <a href="https://ma-technocam.vercel.app" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Visit Live Site ↗</a>
+        <a href="project-milo-ai.html" style="color:var(--color-white);font-weight:600;font-family:var(--font-body);font-size:15px">Next Project →</a>
+      </p>
+    </div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer-cta">
+        <div>
+          <h2 class="footer-cta__title">Have an idea?<br />Let's build it <em>together.</em></h2>
+          <p class="footer-cta__sub">
+            Tell me about your project — a store, a brand website, or a redesign.
+            I'll reply with honest advice, a clear timeline, and a fair quote.
+          </p>
+        </div>
+        <a href="contact.html" class="btn-pill btn-pill--light">
+          <span class="roll-text" data-roll-text>Start a Project</span>
+          <span class="arrow-slide" aria-hidden="true">
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--primary" width="24" height="24" />
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--secondary" width="24" height="24" />
+          </span>
+        </a>
+      </div>
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo" aria-label="AR Home">
+            <span class="site-logo__emblem" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="#110D0C" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+                <path d="M9.5 24.5L17 8.5L24.5 24.5H21.2L17 15.2L12.8 24.5H9.5Z" fill="#FFFFFF" />
+                <path d="M17 18.8C17.25 20.35 18.45 21.55 20 21.8C18.45 22.05 17.25 23.25 17 24.8C16.75 23.25 15.55 22.05 14 21.8C15.55 21.55 16.75 20.35 17 18.8Z" fill="#FB4504" />
+              </svg>
+            </span>
+            <span class="site-logo__wordmark">
+              <span class="site-logo__a">A</span><span class="site-logo__r">R</span><span class="site-logo__dot" aria-hidden="true">.</span>
+            </span>
+          </a>
+          <p class="footer-brand__tagline">
+            Web Developer based in Lahore, Pakistan — building fast business websites,
+            high-converting online stores, and custom digital tools.
+          </p>
+          <div class="footer-socials">
+            <a class="footer-social" href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a>
+            <a class="footer-social" href="https://www.linkedin.com/in/ahmadrazaa-dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037c-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85c3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.06 2.06 0 0 1-2.063-2.065a2.064 2.064 0 1 1 2.063 2.065m1.782 13.019H3.555V9h3.564zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg> LinkedIn</a>
+            <a class="footer-social" href="https://www.instagram.com/adamhayes.dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></svg> Instagram</a>
+            <a class="footer-social" href="https://www.threads.net/@ahmadraaza.dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586c-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543c1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735c.798.361 1.348 1.204 1.348 2.47c0 3.387-3.907 5.232-7.22 5.232c-4.885 0-8.077-3.207-8.077-8.424c0-6.392 4.223-10.487 9.9-10.487c3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0C6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066c4.878 0 9.809-2.846 9.809-7.716c0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453c0-1.483 1.822-1.934 3.606-1.934c.678 0 1.34.045 1.927.173c-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg> Threads</a>
+            <a class="footer-social" href="mailto:ahmadraaza.dev@gmail.com">ahmadraaza.dev@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Navigation</span>
+          <div class="footer-col__links">
+            <a href="index.html" class="footer-col__link">Home</a>
+            <a href="about.html" class="footer-col__link">About Me</a>
+            <a href="services.html" class="footer-col__link">Services</a>
+            <a href="index.html#approach" class="footer-col__link">Working Process</a>
+            <a href="work.html" class="footer-col__link">Selected Work</a>
+            <a href="index.html#faq" class="footer-col__link">FAQ</a>
+            <a href="contact.html" class="footer-col__link">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Core Services</span>
+          <div class="footer-col__links">
+            <a href="services.html#wordpress" class="footer-col__link">WordPress &amp; WooCommerce</a>
+            <a href="services.html#shopify" class="footer-col__link">Shopify Store Development</a>
+            <a href="services.html#framer" class="footer-col__link">Framer &amp; Landing Pages</a>
+            <a href="services.html#chatbots" class="footer-col__link">Custom Plugins &amp; AI Chatbots</a>
+            <a href="services.html#speed-seo" class="footer-col__link">Speed &amp; Local SEO</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Get in Touch</span>
+          <div class="footer-col__links">
+            <a href="mailto:ahmadraaza.dev@gmail.com" class="footer-col__link">ahmadraaza.dev@gmail.com</a>
+            <a href="contact.html" class="footer-col__link">Start a Project</a>
+            <a href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer" class="footer-col__link">GitHub Profile</a>
+            <span class="footer-col__link" style="cursor:default">Lahore, Pakistan · Worldwide</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-watermark" aria-hidden="true">AhmadRaza</div>
+
+      <div class="footer-bottom">
+        <p class="footer-bottom__copy">&copy; <span class="footer-year">2026</span> Ahmad Raza. All rights reserved.</p>
+        <p class="footer-bottom__copy">Designed &amp; built with care in Lahore.</p>
+        <a href="#top" class="footer-bottom__top">
+          <span>Back to top</span>
+          <span aria-hidden="true">&uarr;</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/enhancements.js"></script>
+  <script src="scripts/theme.js"></script>
+</body>
+</html>
