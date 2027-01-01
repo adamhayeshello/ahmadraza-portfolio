@@ -649,7 +649,7 @@ function initContactSection() {
   const copyBtn = document.getElementById("copy-email-btn");
   if (copyBtn) {
     copyBtn.addEventListener("click", async () => {
-      const email = copyBtn.dataset.copyEmail || "hello@ahmadraza.dev";
+      const email = copyBtn.dataset.copyEmail || "ahmadraaza.dev@gmail.com";
       try {
         await navigator.clipboard.writeText(email);
         copyBtn.textContent = "Copied!";
@@ -686,7 +686,7 @@ function initContactSection() {
 
     const subject = encodeURIComponent(`Project Inquiry: ${service} — ${name}`);
     const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nService: ${service}\n\nProject Details:\n${message}`);
-    const mailtoHref = `mailto:hello@ahmadraza.dev?subject=${subject}&body=${body}`;
+    const mailtoHref = `mailto:ahmadraaza.dev@gmail.com?subject=${subject}&body=${body}`;
 
     statusEl.innerHTML = "";
     const textNode = document.createTextNode(

@@ -6,8 +6,7 @@
 (function () {
   "use strict";
 
-  /* >>> Ahmad: apni Gmail yahan lagani hai (ek hi jagah) <<< */
-  const INQUIRY_EMAIL = "hello@ahmadraza.dev";
+  const INQUIRY_EMAIL = "ahmadraaza.dev@gmail.com";
 
   const form = document.getElementById("contact-form");
   if (!form) return;
