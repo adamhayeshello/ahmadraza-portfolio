@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinic OS Case Study — AR · Ahmad Raza</title>
+  <meta name="description" content="Case study: Clinic OS by Ahmad Raza — a complete clinic management SaaS with a ten-module staff panel, signed clinical records, an interactive dental chart, billing, a public clinic website with online booking and a patient portal, all connected live." />
+  <script>try{if(localStorage.getItem('ar-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:ital,wght@0,400;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/global.css" />
+  <link rel="stylesheet" href="styles/sections.css" />
+  <link rel="stylesheet" href="styles/sections-complete.css" />
+  <link rel="stylesheet" href="styles/enhancements.css" />
+  <link rel="stylesheet" href="styles/pages.css" />
+  <link rel="stylesheet" href="styles/theme.css" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="canonical" href="https://ahmadrazaa.vercel.app/project-clinic-os" />
+  <meta property="og:title" content="Clinic OS Case Study — AR · Ahmad Raza" />
+  <meta property="og:description" content="Case study: Clinic OS by Ahmad Raza — a complete clinic management SaaS with a ten-module staff panel, signed clinical records, an interactive dental chart, billing, a public clinic website with online booking and a patient portal, all connected live." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ahmadrazaa.vercel.app/project-clinic-os" />
+  <meta property="og:image" content="https://ahmadrazaa.vercel.app/assets/images/clinic-os-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+  <!-- Preloader 5-Column Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__col" style="--col-index: 0"></div>
+    <div class="preloader__col" style="--col-index: 1"></div>
+    <div class="preloader__col" style="--col-index: 2"></div>
+    <div class="preloader__col" style="--col-index: 3"></div>
+    <div class="preloader__col" style="--col-index: 4"></div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-logo" aria-label="AR Home">
+        <span class="site-logo__emblem" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="arLogoBg" x1="2" y1="2" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1A1514" />
+                <stop offset="100%" stop-color="#070404" />
+              </linearGradient>
+              <radialGradient id="arLogoGlow" cx="0.82" cy="0.82" r="0.7">
+                <stop offset="0%" stop-color="#FB4504" stop-opacity="0.34" />
+                <stop offset="100%" stop-color="#FB4504" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="arLogoStroke" x1="0" y1="0" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="rgba(255,255,255,0.28)" />
+                <stop offset="55%" stop-color="rgba(255,255,255,0.08)" />
+                <stop offset="100%" stop-color="rgba(251,69,4,0.45)" />
+              </linearGradient>
+            </defs>
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="url(#arLogoBg)" />
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="url(#arLogoGlow)" />
+            <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" stroke="url(#arLogoStroke)" stroke-width="1" />
+            <!-- Geometric Studio Apex & Spark -->
+            <path d="M9.5 24.5L17 8.5L24.5 24.5H21.2L17 15.2L12.8 24.5H9.5Z" fill="#FFFFFF" />
+            <path d="M17 18.8C17.25 20.35 18.45 21.55 20 21.8C18.45 22.05 17.25 23.25 17 24.8C16.75 23.25 15.55 22.05 14 21.8C15.55 21.55 16.75 20.35 17 18.8Z" fill="#FB4504" />
+          </svg>
+        </span>
+        <span class="site-logo__wordmark">
+          <span class="site-logo__a">A</span><span class="site-logo__r">R</span><span class="site-logo__dot" aria-hidden="true">.</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Home</span>
+        </a>
+        <a href="work.html" class="site-nav__link is-active" aria-current="page">
+          <span class="roll-text" data-roll-text>Work</span>
+        </a>
+        <a href="services.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Services</span>
+        </a>
+        <a href="about.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>About</span>
+        </a>
+        <a href="contact.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>Contact</span>
+        </a>
+        <a href="cv.html" class="site-nav__link">
+          <span class="roll-text" data-roll-text>CV</span>
+        </a>
+      </nav>
+
+      <a
+        href="contact.html"
+        class="btn-pill btn-pill--accent site-header__cta"
+      >
+        <span class="roll-text" data-roll-text>Let's Talk</span>
+        <span class="arrow-slide" aria-hidden="true">
+          <img
+            src="assets/images/arrow-white.png"
+            alt=""
+            class="arrow-slide__icon arrow-slide__icon--primary"
+            width="24"
+            height="24"
+          />
+          <img
+            src="assets/images/arrow-white.png"
+            alt=""
+            class="arrow-slide__icon arrow-slide__icon--secondary"
+            width="24"
+            height="24"
+          />
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="mobile-menu-toggle"
+        id="mobile-menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span class="mobile-menu-toggle__bar"></span>
+        <span class="mobile-menu-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer__links" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-drawer__link">Home</a>
+      <a href="work.html" class="mobile-drawer__link">Work</a>
+      <a href="services.html" class="mobile-drawer__link">Services</a>
+      <a href="about.html" class="mobile-drawer__link">About</a>
+      <a href="contact.html" class="mobile-drawer__link">Contact</a>
+      <a href="cv.html" class="mobile-drawer__link">CV</a>
+    </nav>
+
+    <a
+      href="contact.html"
+      class="btn-pill btn-pill--accent"
+    >
+      <span>Let's Talk</span>
+      <span class="arrow-slide" aria-hidden="true">
+        <img
+          src="assets/images/arrow-white.png"
+          alt=""
+          class="arrow-slide__icon arrow-slide__icon--primary"
+          width="24"
+          height="24"
+        />
+      </span>
+    </a>
+  </div>
+
+  <main id="top">
+
+    <section class="page-hero"><div class="container">
+      <p class="section-badge"><img src="assets/images/sparkle-dot.svg" alt="" class="section-badge__icon" width="8" height="8" /><span>Case Study · Clinic Management SaaS</span></p>
+      <h1 class="page-hero__title">Clinic OS</h1>
+      <p class="page-hero__sub">Clinic OS is a complete clinic management platform I designed and built end-to-end —
+      not just appointment booking. A ten-module staff panel runs the clinic day to day, a public clinic website
+      takes online bookings straight into that panel, and patients follow their own care in a portal. It is shown
+      with a clearly labelled demo clinic, Hartley Dental Studio in London, so every screen can be tried live.</p>
+      <p style="margin-top:26px;display:flex;gap:18px;flex-wrap:wrap">
+        <a href="work.html" style="color:var(--color-white);font-weight:600;font-family:var(--font-body);font-size:15px">← All Projects</a>
+        <a href="https://clinic-os-pi-three.vercel.app/login" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Staff Panel Demo ↗</a>
+        <a href="https://clinic-os-pi-three.vercel.app/clinic" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Live Demo Clinic ↗</a>
+        <a href="https://clinic-os-pi-three.vercel.app/portal" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Patient Portal ↗</a>
+      </p>
+      <p style="margin-top:14px;font-family:var(--font-body);font-size:14px;color:var(--color-muted)">Try the live demo — demo role accounts are shown below the staff login; tap one to enter as Admin, Doctor or Receptionist.</p>
+    </div></section>
+
+    <section class="page-section"><div class="container">
+      <div class="pg-stats">
+        <div class="pg-stat"><b>10 Modules</b><span>One connected staff panel</span></div>
+        <div class="pg-stat"><b>3 Surfaces</b><span>Staff panel, clinic website, patient portal</span></div>
+        <div class="pg-stat"><b>32-Tooth</b><span>Interactive FDI dental chart</span></div>
+        <div class="pg-stat"><b>Live Demo</b><span>Demo clinic, clearly labelled</span></div>
+      </div>
+    </div></section>
+
+    <section class="page-section"><div class="container"><div style="background:linear-gradient(135deg,#04121c,#0a2e3d 55%,#0e4a5c);border-radius:28px;padding:48px 44px;box-shadow:0 30px 60px rgba(4,18,28,.35)"><div class="pg-split">
+      <div>
+        <h2 class="page-section__title" style="text-align:left;color:#fff">One patient record, from booking to follow-up</h2>
+        <p style="margin-top:18px;color:#cfe8ef">Most clinic software splits the day into separate tools — a diary
+        here, paper notes there, invoices somewhere else. Clinic OS keeps one connected record: a booking made on
+        the clinic website appears at reception, the checkup is charted and signed, treatment completion raises
+        the invoice, and the follow-up is scheduled from the same record.</p>
+        <p style="margin-top:14px;color:#cfe8ef">The design is a calm glass interface over a clinic photograph,
+        fitted to the screen so the whole day — appointments, waiting queue, revenue, follow-ups — is visible at
+        a glance on a laptop, and fully usable on a phone. Clinical safety is built in: signed records lock,
+        corrections are addendums, and prescriptions warn against recorded allergies.</p>
+      </div>
+      <img src="assets/images/clinic-os-cover.svg" alt="Clinic OS staff dashboard overview" width="1200" height="800" style="width:100%;max-width:560px;aspect-ratio:3/2;height:auto;object-fit:cover;justify-self:center;border-radius:24px;display:block" />
+    </div></div></div></section>
+
+    <section class="page-section"><div class="container">
+      <div class="page-section__head">
+        <h2 class="page-section__title">The patient journey</h2>
+        <p class="page-section__sub">One flow through all three surfaces — try it yourself in the live demo.</p>
+      </div>
+      <div class="pg-steps">
+        <div class="pg-step"><b>01</b><h3>Book Online</h3><p>The patient books on the clinic website, choosing treatment, doctor and a real free slot.</p></div>
+        <div class="pg-step"><b>02</b><h3>Reception Confirms</h3><p>The booking lands in the staff panel as pending; reception confirms and checks the patient in.</p></div>
+        <div class="pg-step"><b>03</b><h3>Doctor Checkup</h3><p>The consultation is charted on the dental chart and written as a signed SOAP record.</p></div>
+        <div class="pg-step"><b>04</b><h3>Treatment &amp; Prescription</h3><p>Plan items are completed session by session, with allergy-checked prescriptions.</p></div>
+        <div class="pg-step"><b>05</b><h3>Billing &amp; Follow-up</h3><p>The invoice is raised automatically, payment recorded, and the follow-up scheduled.</p></div>
+      </div>
+    </div></section>
+
+    <section class="page-section"><div class="container">
+      <div class="page-section__head">
+        <h2 class="page-section__title">Inside Clinic OS</h2>
+        <p class="page-section__sub">A proper working system — every module connected, no dead screens.</p>
+      </div>
+      <div class="pg-grid">
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></g></svg></div><h3>Appointments &amp; Waiting Queue</h3>
+          <p>Day and week booking with chair and doctor conflict checks, check-in, a live waiting queue and status flow from pending to completed, cancelled or no-show.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></g></svg></div><h3>Patients &amp; Timelines</h3>
+          <p>Registration with duplicate-phone warnings, allergy flags and one timeline per patient — appointments, records, prescriptions, billing and follow-ups together.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M16 13H8M16 17H8"/></g></svg></div><h3>Clinical Records, Signed</h3>
+          <p>SOAP consultations with vitals and diagnosis. Signing locks the record — corrections happen by addendum only, with author and time, never a silent edit.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></g></svg></div><h3>Interactive Dental Chart</h3>
+          <p>A 32-tooth FDI chart: click a tooth, set its condition — decay, filling, crown, root canal, implant, missing — and send it straight into a treatment plan.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M10.5 20.5a5 5 0 0 1-7-7l7-7a5 5 0 1 1 7 7l-7 7Z"/><path d="m8.5 8.5 7 7"/></g></svg></div><h3>Treatments &amp; Prescriptions</h3>
+          <p>Treatment plans with estimates and sessions; completing an item raises the invoice. Prescriptions use templates and warn when a medicine clashes with a patient allergy.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></g></svg></div><h3>Billing &amp; Payments</h3>
+          <p>Invoices from treatments or appointments, partial payments by cash, card or bank, refunds, printable receipts, outstanding balances and daily closing.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></g></svg></div><h3>Follow-ups &amp; Recalls</h3>
+          <p>Doctor-set follow-ups with overdue, today and upcoming lists, callback tasks and email/SMS reminder templates — shown honestly as demo-queued, never falsely sent.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></g></svg></div><h3>Reports &amp; Settings</h3>
+          <p>Revenue and appointment reports by day, doctor performance, no-show rate and CSV export — plus clinic profile, services and pricing, staff roles and a full audit log.</p></div>
+        <div class="pg-card"><div class="pg-card__icon" style="color:var(--color-accent)"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></g></svg></div><h3>Clinic Website &amp; Patient Portal</h3>
+          <p>A public clinic site with services, prices and online booking into the staff panel, and a patient portal for appointments, treatments, prescriptions and invoices.</p></div>
+      </div>
+    </div></section>
+
+    <section class="page-section"><div class="container">
+      <div class="page-section__head">
+        <h2 class="page-section__title">Screens from the live demo</h2>
+        <p class="page-section__sub">Real screenshots of the working product, shown with demo clinic data.</p>
+      </div>
+      <div class="pg-grid">
+        <figure class="pg-card" style="padding:14px;margin:0"><img src="assets/images/clinic-os-clinical.svg" alt="Clinical Records with the interactive dental chart" width="1200" height="800" loading="lazy" style="width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;border-radius:16px;display:block" /><figcaption style="margin-top:12px;font-family:var(--font-body);font-size:14px;color:var(--color-muted)">Clinical Records &amp; Dental Chart</figcaption></figure>
+        <figure class="pg-card" style="padding:14px;margin:0"><img src="assets/images/clinic-os-clinic.svg" alt="Hartley Dental Studio live demo clinic website" width="1200" height="800" loading="lazy" style="width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;border-radius:16px;display:block" /><figcaption style="margin-top:12px;font-family:var(--font-body);font-size:14px;color:var(--color-muted)">Live Demo Clinic Website</figcaption></figure>
+        <figure class="pg-card" style="padding:14px;margin:0"><img src="assets/images/clinic-os-portal.svg" alt="Clinic OS patient portal home" width="1200" height="800" loading="lazy" style="width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;border-radius:16px;display:block" /><figcaption style="margin-top:12px;font-family:var(--font-body);font-size:14px;color:var(--color-muted)">Patient Portal</figcaption></figure>
+        <figure class="pg-card" style="padding:14px;margin:0"><img src="assets/images/clinic-os-billing.svg" alt="Clinic OS billing, invoices and daily closing" width="1200" height="800" loading="lazy" style="width:100%;aspect-ratio:3/2;height:auto;object-fit:cover;border-radius:16px;display:block" /><figcaption style="margin-top:12px;font-family:var(--font-body);font-size:14px;color:var(--color-muted)">Billing &amp; Daily Closing</figcaption></figure>
+      </div>
+      <div class="pg-tags" style="justify-content:center;margin-top:34px">
+        <span class="pg-tag">Next.js · React</span>
+        <span class="pg-tag">SaaS Dashboard</span>
+        <span class="pg-tag">Role-Based Access</span>
+        <span class="pg-tag">Online Booking</span>
+        <span class="pg-tag">Patient Portal</span>
+        <span class="pg-tag">Responsive · Day &amp; Night</span>
+      </div>
+      <p style="margin-top:22px;text-align:center;font-family:var(--font-body);font-size:14px;color:var(--color-muted)">Clinic OS is my own product, presented with a demo clinic — Hartley Dental Studio, London, prices in GBP. Demo messages are shown as queued, and demo payments charge nothing.</p>
+      <p style="margin-top:30px;display:flex;gap:18px;flex-wrap:wrap;justify-content:center">
+        <a href="https://clinic-os-pi-three.vercel.app/login" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Staff Panel Demo ↗</a>
+        <a href="https://clinic-os-pi-three.vercel.app/clinic" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Live Demo Clinic ↗</a>
+        <a href="https://clinic-os-pi-three.vercel.app/portal" target="_blank" rel="noopener noreferrer" style="color:var(--color-accent);font-weight:600;font-family:var(--font-body);font-size:15px">Patient Portal ↗</a>
+        <a href="project-milo-ai.html" style="color:var(--color-white);font-weight:600;font-family:var(--font-body);font-size:15px">Next Project →</a>
+      </p>
+    </div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer-cta">
+        <div>
+          <h2 class="footer-cta__title">Have an idea?<br />Let's build it <em>together.</em></h2>
+          <p class="footer-cta__sub">
+            Tell me about your project — a store, a brand website, or a redesign.
+            I'll reply with honest advice, a clear timeline, and a fair quote.
+          </p>
+        </div>
+        <a href="contact.html" class="btn-pill btn-pill--light">
+          <span class="roll-text" data-roll-text>Start a Project</span>
+          <span class="arrow-slide" aria-hidden="true">
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--primary" width="24" height="24" />
+            <img src="assets/images/arrow-dark.png" alt="" class="arrow-slide__icon arrow-slide__icon--secondary" width="24" height="24" />
+          </span>
+        </a>
+      </div>
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo" aria-label="AR Home">
+            <span class="site-logo__emblem" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.75" y="0.75" width="32.5" height="32.5" rx="9" fill="#110D0C" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+                <path d="M9.5 24.5L17 8.5L24.5 24.5H21.2L17 15.2L12.8 24.5H9.5Z" fill="#FFFFFF" />
+                <path d="M17 18.8C17.25 20.35 18.45 21.55 20 21.8C18.45 22.05 17.25 23.25 17 24.8C16.75 23.25 15.55 22.05 14 21.8C15.55 21.55 16.75 20.35 17 18.8Z" fill="#FB4504" />
+              </svg>
+            </span>
+            <span class="site-logo__wordmark">
+              <span class="site-logo__a">A</span><span class="site-logo__r">R</span><span class="site-logo__dot" aria-hidden="true">.</span>
+            </span>
+          </a>
+          <p class="footer-brand__tagline">
+            Web Developer based in Lahore, Pakistan — building fast business websites,
+            high-converting online stores, and custom digital tools.
+          </p>
+          <div class="footer-socials">
+            <a class="footer-social" href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a>
+            <a class="footer-social" href="https://www.linkedin.com/in/ahmadrazaa-dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037c-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85c3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.06 2.06 0 0 1-2.063-2.065a2.064 2.064 0 1 1 2.063 2.065m1.782 13.019H3.555V9h3.564zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg> LinkedIn</a>
+            <a class="footer-social" href="https://www.instagram.com/adamhayes.dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></svg> Instagram</a>
+            <a class="footer-social" href="https://www.threads.net/@ahmadraaza.dev" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586c-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543c1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735c.798.361 1.348 1.204 1.348 2.47c0 3.387-3.907 5.232-7.22 5.232c-4.885 0-8.077-3.207-8.077-8.424c0-6.392 4.223-10.487 9.9-10.487c3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0C6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066c4.878 0 9.809-2.846 9.809-7.716c0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453c0-1.483 1.822-1.934 3.606-1.934c.678 0 1.34.045 1.927.173c-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg> Threads</a>
+            <a class="footer-social" href="mailto:ahmadraaza.dev@gmail.com">ahmadraaza.dev@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Navigation</span>
+          <div class="footer-col__links">
+            <a href="index.html" class="footer-col__link">Home</a>
+            <a href="about.html" class="footer-col__link">About Me</a>
+            <a href="services.html" class="footer-col__link">Services</a>
+            <a href="index.html#approach" class="footer-col__link">Working Process</a>
+            <a href="work.html" class="footer-col__link">Selected Work</a>
+            <a href="index.html#faq" class="footer-col__link">FAQ</a>
+            <a href="contact.html" class="footer-col__link">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Core Services</span>
+          <div class="footer-col__links">
+            <a href="services.html#wordpress" class="footer-col__link">WordPress &amp; WooCommerce</a>
+            <a href="services.html#shopify" class="footer-col__link">Shopify Store Development</a>
+            <a href="services.html#framer" class="footer-col__link">Framer &amp; Landing Pages</a>
+            <a href="services.html#chatbots" class="footer-col__link">Custom Plugins &amp; AI Chatbots</a>
+            <a href="services.html#speed-seo" class="footer-col__link">Speed &amp; Local SEO</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col__title">Get in Touch</span>
+          <div class="footer-col__links">
+            <a href="mailto:ahmadraaza.dev@gmail.com" class="footer-col__link">ahmadraaza.dev@gmail.com</a>
+            <a href="contact.html" class="footer-col__link">Start a Project</a>
+            <a href="https://github.com/adamhayeshello" target="_blank" rel="noopener noreferrer" class="footer-col__link">GitHub Profile</a>
+            <span class="footer-col__link" style="cursor:default">Lahore, Pakistan · Worldwide</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-watermark" aria-hidden="true">AhmadRaza</div>
+
+      <div class="footer-bottom">
+        <p class="footer-bottom__copy">&copy; <span class="footer-year">2026</span> Ahmad Raza. All rights reserved.</p>
+        <p class="footer-bottom__copy">Designed &amp; built with care in Lahore.</p>
+        <a href="#top" class="footer-bottom__top">
+          <span>Back to top</span>
+          <span aria-hidden="true">&uarr;</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/enhancements.js"></script>
+  <script src="scripts/theme.js"></script>
+</body>
+</html>
